@@ -617,22 +617,7 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "10:58 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-7-2991662",
-   "week": 12,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Mack Hollins",
-   "slot": "WR",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873093",
-   "game": "NE @ LAC",
-   "clock": "6:26 - 2nd",
+   "clock": "6:02 - 2nd",
    "quarter": 2
   },
   {
@@ -647,9 +632,9 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "10:58 - 2nd",
+   "clock": "6:02 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-11-29T22:15:13Z"
+ "updated": "2026-11-29T22:30:24Z"
 }
