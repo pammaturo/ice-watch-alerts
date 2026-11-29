@@ -591,22 +591,7 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "1:01 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-10-3117256",
-   "week": 12,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Dalton Schultz",
-   "slot": "FLEX",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "3:06 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -621,7 +606,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "7:19 - 2nd",
+   "clock": "1:51 - 2nd",
    "quarter": 2
   },
   {
@@ -636,7 +621,7 @@
    "points": 0.0,
    "gameId": "401873088",
    "game": "NYG @ IND",
-   "clock": "4:40 - 2nd",
+   "clock": "0:11 - 2nd",
    "quarter": 2
   },
   {
@@ -651,7 +636,7 @@
    "points": 0.0,
    "gameId": "401873084",
    "game": "ATL @ MIN",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -666,7 +651,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "7:19 - 2nd",
+   "clock": "1:51 - 2nd",
    "quarter": 2
   },
   {
@@ -681,7 +666,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "3:06 - 2nd",
+   "clock": "0:12 - 2nd",
    "quarter": 2
   },
   {
@@ -696,24 +681,9 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "3:06 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-7-4429615",
-   "week": 12,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Zay Flowers",
-   "slot": "WR",
-   "nfl": "BAL",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "3:06 - 2nd",
+   "clock": "0:12 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-11-29T19:15:14Z"
+ "updated": "2026-11-29T19:30:17Z"
 }
