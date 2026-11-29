@@ -591,7 +591,22 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "7:57 - 3rd",
+   "clock": "0:31 - 3rd",
+   "quarter": 3
+  },
+  {
+   "id": "12-16-4361050",
+   "week": 12,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "Isaiah Likely",
+   "slot": "TE",
+   "nfl": "NYG",
+   "points": 0.0,
+   "gameId": "401873088",
+   "game": "NYG @ IND",
+   "clock": "8:08 - 3rd",
    "quarter": 3
   },
   {
@@ -606,7 +621,7 @@
    "points": 0.0,
    "gameId": "401873084",
    "game": "ATL @ MIN",
-   "clock": "13:10 - 3rd",
+   "clock": "5:46 - 3rd",
    "quarter": 3
   },
   {
@@ -621,7 +636,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "15:00 - 3rd",
+   "clock": "9:21 - 3rd",
    "quarter": 3
   },
   {
@@ -636,7 +651,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "15:00 - 3rd",
+   "clock": "9:21 - 3rd",
    "quarter": 3
   },
   {
@@ -651,21 +666,6 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "0:06 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-16-4361050",
-   "week": 12,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Isaiah Likely",
-   "slot": "TE",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873088",
-   "game": "NYG @ IND",
    "clock": "Halftime",
    "quarter": 2
   },
@@ -681,9 +681,9 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "0:06 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-11-29T19:45:18Z"
+ "updated": "2026-11-29T20:00:19Z"
 }
