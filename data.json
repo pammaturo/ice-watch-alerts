@@ -593,21 +593,6 @@
  ],
  "live": [
   {
-   "id": "12-16-4429160",
-   "week": 12,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "De'Von Achane",
-   "slot": "FLEX",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "6:10 - 4th",
-   "quarter": 4
-  },
-  {
    "id": "12-2-4686422",
    "week": 12,
    "teamId": 2,
@@ -619,9 +604,84 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "0:16 - 4th",
+   "clock": "9:55 - OT",
+   "quarter": 5
+  },
+  {
+   "id": "12-16-4429160",
+   "week": 12,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "De'Von Achane",
+   "slot": "FLEX",
+   "nfl": "MIA",
+   "points": 0.0,
+   "gameId": "401873089",
+   "game": "NYJ @ MIA",
+   "clock": "5:00 - 4th",
    "quarter": 4
+  },
+  {
+   "id": "12-13-4362081",
+   "week": 12,
+   "teamId": 13,
+   "team": "Kipps Bay Dumpers",
+   "owner": "Jack Engelhardt",
+   "player": "Cameron Dicker",
+   "slot": "K",
+   "nfl": "LAC",
+   "points": 0.0,
+   "gameId": "401873093",
+   "game": "NE @ LAC",
+   "clock": "13:51 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "12-13-3046439",
+   "week": 12,
+   "teamId": 13,
+   "team": "Kipps Bay Dumpers",
+   "owner": "Jack Engelhardt",
+   "player": "Hunter Henry",
+   "slot": "TE",
+   "nfl": "NE",
+   "points": 0.0,
+   "gameId": "401873093",
+   "game": "NE @ LAC",
+   "clock": "13:51 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "12-7-2991662",
+   "week": 12,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Mack Hollins",
+   "slot": "WR",
+   "nfl": "NE",
+   "points": 0.0,
+   "gameId": "401873093",
+   "game": "NE @ LAC",
+   "clock": "13:51 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "12-7-4240391",
+   "week": 12,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Tommy DeVito",
+   "slot": "QB",
+   "nfl": "NE",
+   "points": 0.0,
+   "gameId": "401873093",
+   "game": "NE @ LAC",
+   "clock": "13:51 - 1st",
+   "quarter": 1
   }
  ],
- "updated": "2026-11-29T21:00:20Z"
+ "updated": "2026-11-29T21:08:14Z"
 }
