@@ -617,8 +617,8 @@
    "points": 0.0,
    "gameId": "401873092",
    "game": "WSH @ ARI",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "13:20 - 3rd",
+   "quarter": 3
   },
   {
    "id": "12-5-3040151",
@@ -632,7 +632,7 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -647,9 +647,9 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-11-29T22:45:13Z"
+ "updated": "2026-11-29T23:00:17Z"
 }
