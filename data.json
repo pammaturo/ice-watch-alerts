@@ -606,21 +606,6 @@
  ],
  "live": [
   {
-   "id": "12-10-5081335",
-   "week": 12,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Drew Stevens",
-   "slot": "K",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873092",
-   "game": "WSH @ ARI",
-   "clock": "12:29 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "12-5-3040151",
    "week": 12,
    "teamId": 5,
@@ -632,7 +617,7 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "15:00 - 2nd",
+   "clock": "10:58 - 2nd",
    "quarter": 2
   },
   {
@@ -647,7 +632,7 @@
    "points": 0.0,
    "gameId": "401873093",
    "game": "NE @ LAC",
-   "clock": "12:30 - 2nd",
+   "clock": "6:26 - 2nd",
    "quarter": 2
   },
   {
@@ -662,9 +647,9 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "15:00 - 2nd",
+   "clock": "10:58 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-11-29T22:00:17Z"
+ "updated": "2026-11-29T22:15:13Z"
 }
