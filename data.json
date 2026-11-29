@@ -604,7 +604,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "9:55 - OT",
+   "clock": "6:39 - OT",
    "quarter": 5
   },
   {
@@ -619,7 +619,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "5:00 - 4th",
+   "clock": "2:00 - 4th",
    "quarter": 4
   },
   {
@@ -634,22 +634,7 @@
    "points": 0.0,
    "gameId": "401873093",
    "game": "NE @ LAC",
-   "clock": "13:51 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-13-3046439",
-   "week": 12,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Hunter Henry",
-   "slot": "TE",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873093",
-   "game": "NE @ LAC",
-   "clock": "13:51 - 1st",
+   "clock": "10:57 - 1st",
    "quarter": 1
   },
   {
@@ -664,24 +649,9 @@
    "points": 0.0,
    "gameId": "401873093",
    "game": "NE @ LAC",
-   "clock": "13:51 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-7-4240391",
-   "week": 12,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Tommy DeVito",
-   "slot": "QB",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873093",
-   "game": "NE @ LAC",
-   "clock": "13:51 - 1st",
+   "clock": "10:57 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-11-29T21:08:14Z"
+ "updated": "2026-11-29T21:15:16Z"
 }
