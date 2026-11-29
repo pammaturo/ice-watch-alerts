@@ -580,21 +580,6 @@
  ],
  "live": [
   {
-   "id": "12-4-4360234",
-   "week": 12,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Evan McPherson",
-   "slot": "K",
-   "nfl": "CIN",
-   "points": -1.0,
-   "gameId": "401873087",
-   "game": "NO @ CIN",
-   "clock": "2:58 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "12-14-3054850",
    "week": 12,
    "teamId": 14,
@@ -606,22 +591,7 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "2:58 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-9-4427366",
-   "week": 12,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Breece Hall",
-   "slot": "RB",
-   "nfl": "NYJ",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "12:50 - 2nd",
+   "clock": "1:01 - 2nd",
    "quarter": 2
   },
   {
@@ -636,7 +606,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "10:49 - 2nd",
+   "clock": "3:06 - 2nd",
    "quarter": 2
   },
   {
@@ -651,22 +621,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "12:50 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-4-4367209",
-   "week": 12,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Greg Dulcich",
-   "slot": "TE",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "12:50 - 2nd",
+   "clock": "7:19 - 2nd",
    "quarter": 2
   },
   {
@@ -681,7 +636,7 @@
    "points": 0.0,
    "gameId": "401873088",
    "game": "NYG @ IND",
-   "clock": "8:52 - 2nd",
+   "clock": "4:40 - 2nd",
    "quarter": 2
   },
   {
@@ -696,7 +651,7 @@
    "points": 0.0,
    "gameId": "401873084",
    "game": "ATL @ MIN",
-   "clock": "6:51 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   },
   {
@@ -711,7 +666,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "12:50 - 2nd",
+   "clock": "7:19 - 2nd",
    "quarter": 2
   },
   {
@@ -726,7 +681,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "10:49 - 2nd",
+   "clock": "3:06 - 2nd",
    "quarter": 2
   },
   {
@@ -741,7 +696,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "10:49 - 2nd",
+   "clock": "3:06 - 2nd",
    "quarter": 2
   },
   {
@@ -756,9 +711,9 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "10:49 - 2nd",
+   "clock": "3:06 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-11-29T19:00:28Z"
+ "updated": "2026-11-29T19:15:14Z"
 }
