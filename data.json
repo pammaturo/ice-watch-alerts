@@ -591,7 +591,37 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "0:31 - 3rd",
+   "clock": "12:07 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "12-10-4361409",
+   "week": 12,
+   "teamId": 10,
+   "team": "Arizona Diamondbacks",
+   "owner": "Daniel Kelly",
+   "player": "Jahan Dotson",
+   "slot": "WR",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873084",
+   "game": "ATL @ MIN",
+   "clock": "14:41 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "12-16-4429160",
+   "week": 12,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "De'Von Achane",
+   "slot": "FLEX",
+   "nfl": "MIA",
+   "points": 0.0,
+   "gameId": "401873089",
+   "game": "NYJ @ MIA",
+   "clock": "7:50 - 3rd",
    "quarter": 3
   },
   {
@@ -606,22 +636,7 @@
    "points": 0.0,
    "gameId": "401873088",
    "game": "NYG @ IND",
-   "clock": "8:08 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "12-10-4361409",
-   "week": 12,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Jahan Dotson",
-   "slot": "WR",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873084",
-   "game": "ATL @ MIN",
-   "clock": "5:46 - 3rd",
+   "clock": "2:08 - 3rd",
    "quarter": 3
   },
   {
@@ -636,7 +651,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "9:21 - 3rd",
+   "clock": "1:12 - 3rd",
    "quarter": 3
   },
   {
@@ -651,39 +666,9 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "9:21 - 3rd",
+   "clock": "1:12 - 3rd",
    "quarter": 3
-  },
-  {
-   "id": "12-16-4429160",
-   "week": 12,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "De'Von Achane",
-   "slot": "FLEX",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "Halftime",
-   "quarter": 2
-  },
-  {
-   "id": "12-7-4682745",
-   "week": 12,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Jaylen Wright",
-   "slot": "RB",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "Halftime",
-   "quarter": 2
   }
  ],
- "updated": "2026-11-29T20:00:19Z"
+ "updated": "2026-11-29T20:15:13Z"
 }
