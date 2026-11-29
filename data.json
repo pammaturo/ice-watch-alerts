@@ -591,7 +591,7 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "12:07 - 4th",
+   "clock": "7:58 - 4th",
    "quarter": 4
   },
   {
@@ -606,7 +606,37 @@
    "points": 0.0,
    "gameId": "401873084",
    "game": "ATL @ MIN",
-   "clock": "14:41 - 4th",
+   "clock": "10:24 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "12-2-3116365",
+   "week": 12,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Mark Andrews",
+   "slot": "TE",
+   "nfl": "BAL",
+   "points": 0.0,
+   "gameId": "401873085",
+   "game": "BAL @ HOU",
+   "clock": "10:05 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "12-2-4686422",
+   "week": 12,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Xavier Hutchinson",
+   "slot": "FLEX",
+   "nfl": "HOU",
+   "points": 0.0,
+   "gameId": "401873085",
+   "game": "BAL @ HOU",
+   "clock": "10:05 - 4th",
    "quarter": 4
   },
   {
@@ -621,54 +651,9 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "7:50 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "12-16-4361050",
-   "week": 12,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Isaiah Likely",
-   "slot": "TE",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873088",
-   "game": "NYG @ IND",
-   "clock": "2:08 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "12-2-3116365",
-   "week": 12,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Mark Andrews",
-   "slot": "TE",
-   "nfl": "BAL",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "1:12 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "12-2-4686422",
-   "week": 12,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Xavier Hutchinson",
-   "slot": "FLEX",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "1:12 - 3rd",
+   "clock": "2:25 - 3rd",
    "quarter": 3
   }
  ],
- "updated": "2026-11-29T20:15:13Z"
+ "updated": "2026-11-29T20:30:14Z"
 }
