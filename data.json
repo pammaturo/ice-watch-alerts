@@ -606,36 +606,6 @@
  ],
  "live": [
   {
-   "id": "12-10-5081335",
-   "week": 12,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Drew Stevens",
-   "slot": "K",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873092",
-   "game": "WSH @ ARI",
-   "clock": "4:58 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "12-5-3040151",
-   "week": 12,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "George Kittle",
-   "slot": "TE",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873091",
-   "game": "SEA @ SF",
-   "clock": "11:32 - 3rd",
-   "quarter": 3
-  },
-  {
    "id": "12-15-16737",
    "week": 12,
    "teamId": 15,
@@ -647,9 +617,9 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "11:32 - 3rd",
+   "clock": "4:36 - 3rd",
    "quarter": 3
   }
  ],
- "updated": "2026-11-29T23:15:13Z"
+ "updated": "2026-11-29T23:30:20Z"
 }
