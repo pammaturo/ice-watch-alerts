@@ -580,18 +580,18 @@
  ],
  "live": [
   {
-   "id": "12-14-3054850",
+   "id": "12-16-4429160",
    "week": 12,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Alvin Kamara",
-   "slot": "RB",
-   "nfl": "NO",
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "De'Von Achane",
+   "slot": "FLEX",
+   "nfl": "MIA",
    "points": 0.0,
-   "gameId": "401873087",
-   "game": "NO @ CIN",
-   "clock": "7:58 - 4th",
+   "gameId": "401873089",
+   "game": "NYJ @ MIA",
+   "clock": "14:08 - 4th",
    "quarter": 4
   },
   {
@@ -606,7 +606,7 @@
    "points": 0.0,
    "gameId": "401873084",
    "game": "ATL @ MIN",
-   "clock": "10:24 - 4th",
+   "clock": "4:46 - 4th",
    "quarter": 4
   },
   {
@@ -621,7 +621,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "10:05 - 4th",
+   "clock": "4:28 - 4th",
    "quarter": 4
   },
   {
@@ -636,24 +636,9 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "10:05 - 4th",
+   "clock": "4:28 - 4th",
    "quarter": 4
-  },
-  {
-   "id": "12-16-4429160",
-   "week": 12,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "De'Von Achane",
-   "slot": "FLEX",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "2:25 - 3rd",
-   "quarter": 3
   }
  ],
- "updated": "2026-11-29T20:30:14Z"
+ "updated": "2026-11-29T20:45:14Z"
 }
