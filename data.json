@@ -591,8 +591,8 @@
    "points": -1.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "2:21 - 1st",
-   "quarter": 1
+   "clock": "12:03 - 2nd",
+   "quarter": 2
   },
   {
    "id": "12-14-3054850",
@@ -606,7 +606,82 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "2:21 - 1st",
+   "clock": "12:03 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-16-4361050",
+   "week": 12,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "Isaiah Likely",
+   "slot": "TE",
+   "nfl": "NYG",
+   "points": 0.0,
+   "gameId": "401873088",
+   "game": "NYG @ IND",
+   "clock": "14:15 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-17-4362628",
+   "week": 12,
+   "teamId": 17,
+   "team": "Club La La Land",
+   "owner": "Michael Calamari",
+   "player": "Ja'Marr Chase",
+   "slot": "WR",
+   "nfl": "CIN",
+   "points": 0.0,
+   "gameId": "401873087",
+   "game": "NO @ CIN",
+   "clock": "12:03 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-10-4361409",
+   "week": 12,
+   "teamId": 10,
+   "team": "Arizona Diamondbacks",
+   "owner": "Daniel Kelly",
+   "player": "Jahan Dotson",
+   "slot": "WR",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873084",
+   "game": "ATL @ MIN",
+   "clock": "12:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-15-4431459",
+   "week": 12,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Tyler Warren",
+   "slot": "TE",
+   "nfl": "IND",
+   "points": 0.0,
+   "gameId": "401873088",
+   "game": "NYG @ IND",
+   "clock": "14:15 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-7-4682745",
+   "week": 12,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Jaylen Wright",
+   "slot": "RB",
+   "nfl": "MIA",
+   "points": -0.1,
+   "gameId": "401873089",
+   "game": "NYJ @ MIA",
+   "clock": "3:43 - 1st",
    "quarter": 1
   },
   {
@@ -621,7 +696,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "7:14 - 1st",
+   "clock": "3:43 - 1st",
    "quarter": 1
   },
   {
@@ -636,7 +711,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "6:58 - 1st",
+   "clock": "End of 1st",
    "quarter": 1
   },
   {
@@ -651,7 +726,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "7:14 - 1st",
+   "clock": "3:43 - 1st",
    "quarter": 1
   },
   {
@@ -666,82 +741,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "7:14 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-16-4361050",
-   "week": 12,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Isaiah Likely",
-   "slot": "TE",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873088",
-   "game": "NYG @ IND",
-   "clock": "3:35 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-17-4362628",
-   "week": 12,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Ja'Marr Chase",
-   "slot": "WR",
-   "nfl": "CIN",
-   "points": 0.0,
-   "gameId": "401873087",
-   "game": "NO @ CIN",
-   "clock": "2:21 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-10-4361409",
-   "week": 12,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Jahan Dotson",
-   "slot": "WR",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873084",
-   "game": "ATL @ MIN",
-   "clock": "2:50 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-8-3916433",
-   "week": 12,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Jakobi Meyers",
-   "slot": "FLEX",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873090",
-   "game": "TEN @ JAX",
-   "clock": "4:03 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-7-4682745",
-   "week": 12,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Jaylen Wright",
-   "slot": "RB",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "7:14 - 1st",
+   "clock": "3:43 - 1st",
    "quarter": 1
   },
   {
@@ -756,37 +756,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "6:58 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-1-4258173",
-   "week": 12,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "Nico Collins",
-   "slot": "WR",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "6:58 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-15-4431459",
-   "week": 12,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Tyler Warren",
-   "slot": "TE",
-   "nfl": "IND",
-   "points": 0.0,
-   "gameId": "401873088",
-   "game": "NYG @ IND",
-   "clock": "3:35 - 1st",
+   "clock": "End of 1st",
    "quarter": 1
   },
   {
@@ -801,7 +771,7 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "6:58 - 1st",
+   "clock": "End of 1st",
    "quarter": 1
   },
   {
@@ -816,9 +786,9 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "6:58 - 1st",
+   "clock": "End of 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-11-29T18:30:15Z"
+ "updated": "2026-11-29T18:45:12Z"
 }
