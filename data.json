@@ -606,63 +606,48 @@
  ],
  "live": [
   {
-   "id": "12-12-5081432",
-   "week": 12,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Antonio Williams",
-   "slot": "WR",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873092",
-   "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-15-3068267",
-   "week": 12,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Austin Ekeler",
-   "slot": "FLEX",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873092",
-   "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-13-4362081",
-   "week": 12,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Cameron Dicker",
-   "slot": "K",
-   "nfl": "LAC",
-   "points": 0.0,
-   "gameId": "401873093",
-   "game": "NE @ LAC",
-   "clock": "6:07 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-7-4360635",
+   "id": "12-7-4240391",
    "week": 12,
    "teamId": 7,
    "team": "your mom alright",
    "owner": "Dylan Snyder",
-   "player": "Chig Okonkwo",
-   "slot": "TE",
-   "nfl": "WSH",
+   "player": "Tommy DeVito",
+   "slot": "QB",
+   "nfl": "NE",
+   "points": -0.76,
+   "gameId": "401873093",
+   "game": "NE @ LAC",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-7-2991662",
+   "week": 12,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Mack Hollins",
+   "slot": "WR",
+   "nfl": "NE",
    "points": 0.0,
+   "gameId": "401873093",
+   "game": "NE @ LAC",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-14-4426348",
+   "week": 12,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Jayden Daniels",
+   "slot": "QB",
+   "nfl": "WSH",
+   "points": -0.56,
    "gameId": "401873092",
    "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
+   "clock": "6:05 - 1st",
    "quarter": 1
   },
   {
@@ -677,7 +662,7 @@
    "points": 0.0,
    "gameId": "401873092",
    "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
+   "clock": "6:05 - 1st",
    "quarter": 1
   },
   {
@@ -692,7 +677,7 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "12:08 - 1st",
+   "clock": "6:08 - 1st",
    "quarter": 1
   },
   {
@@ -707,37 +692,7 @@
    "points": 0.0,
    "gameId": "401873092",
    "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-13-4430878",
-   "week": 12,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Jaxon Smith-Njigba",
-   "slot": "WR",
-   "nfl": "SEA",
-   "points": 0.0,
-   "gameId": "401873091",
-   "game": "SEA @ SF",
-   "clock": "12:08 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-14-4426348",
-   "week": 12,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Jayden Daniels",
-   "slot": "QB",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873092",
-   "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
+   "clock": "6:05 - 1st",
    "quarter": 1
   },
   {
@@ -752,22 +707,7 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "12:08 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-7-2991662",
-   "week": 12,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Mack Hollins",
-   "slot": "WR",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873093",
-   "game": "NE @ LAC",
-   "clock": "6:07 - 1st",
+   "clock": "6:08 - 1st",
    "quarter": 1
   },
   {
@@ -782,22 +722,7 @@
    "points": 0.0,
    "gameId": "401873091",
    "game": "SEA @ SF",
-   "clock": "12:08 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-14-2976212",
-   "week": 12,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Stefon Diggs",
-   "slot": "WR",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873092",
-   "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
+   "clock": "6:08 - 1st",
    "quarter": 1
   },
   {
@@ -812,24 +737,9 @@
    "points": 0.0,
    "gameId": "401873092",
    "game": "WSH @ ARI",
-   "clock": "13:21 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-5-4426385",
-   "week": 12,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "Zach Charbonnet",
-   "slot": "FLEX",
-   "nfl": "SEA",
-   "points": 0.0,
-   "gameId": "401873091",
-   "game": "SEA @ SF",
-   "clock": "12:08 - 1st",
+   "clock": "6:05 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-11-29T21:30:16Z"
+ "updated": "2026-11-29T21:45:12Z"
 }
