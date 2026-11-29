@@ -591,7 +591,7 @@
    "points": -1.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "12:03 - 2nd",
+   "clock": "2:58 - 2nd",
    "quarter": 2
   },
   {
@@ -606,7 +606,67 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "12:03 - 2nd",
+   "clock": "2:58 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-9-4427366",
+   "week": 12,
+   "teamId": 9,
+   "team": "Fenway Food Smugglers",
+   "owner": "John O'Friel",
+   "player": "Breece Hall",
+   "slot": "RB",
+   "nfl": "NYJ",
+   "points": 0.0,
+   "gameId": "401873089",
+   "game": "NYJ @ MIA",
+   "clock": "12:50 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-10-3117256",
+   "week": 12,
+   "teamId": 10,
+   "team": "Arizona Diamondbacks",
+   "owner": "Daniel Kelly",
+   "player": "Dalton Schultz",
+   "slot": "FLEX",
+   "nfl": "HOU",
+   "points": 0.0,
+   "gameId": "401873085",
+   "game": "BAL @ HOU",
+   "clock": "10:49 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-16-4429160",
+   "week": 12,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "De'Von Achane",
+   "slot": "FLEX",
+   "nfl": "MIA",
+   "points": 0.0,
+   "gameId": "401873089",
+   "game": "NYJ @ MIA",
+   "clock": "12:50 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "12-4-4367209",
+   "week": 12,
+   "teamId": 4,
+   "team": "Funnel Guy",
+   "owner": "Ryan Gregware",
+   "player": "Greg Dulcich",
+   "slot": "TE",
+   "nfl": "MIA",
+   "points": 0.0,
+   "gameId": "401873089",
+   "game": "NYJ @ MIA",
+   "clock": "12:50 - 2nd",
    "quarter": 2
   },
   {
@@ -621,22 +681,7 @@
    "points": 0.0,
    "gameId": "401873088",
    "game": "NYG @ IND",
-   "clock": "14:15 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-17-4362628",
-   "week": 12,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Ja'Marr Chase",
-   "slot": "WR",
-   "nfl": "CIN",
-   "points": 0.0,
-   "gameId": "401873087",
-   "game": "NO @ CIN",
-   "clock": "12:03 - 2nd",
+   "clock": "8:52 - 2nd",
    "quarter": 2
   },
   {
@@ -651,22 +696,7 @@
    "points": 0.0,
    "gameId": "401873084",
    "game": "ATL @ MIN",
-   "clock": "12:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-15-4431459",
-   "week": 12,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Tyler Warren",
-   "slot": "TE",
-   "nfl": "IND",
-   "points": 0.0,
-   "gameId": "401873088",
-   "game": "NYG @ IND",
-   "clock": "14:15 - 2nd",
+   "clock": "6:51 - 2nd",
    "quarter": 2
   },
   {
@@ -678,71 +708,11 @@
    "player": "Jaylen Wright",
    "slot": "RB",
    "nfl": "MIA",
-   "points": -0.1,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "3:43 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-9-4427366",
-   "week": 12,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Breece Hall",
-   "slot": "RB",
-   "nfl": "NYJ",
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "3:43 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-10-3117256",
-   "week": 12,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Dalton Schultz",
-   "slot": "FLEX",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "End of 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-16-4429160",
-   "week": 12,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "De'Von Achane",
-   "slot": "FLEX",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "3:43 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "12-4-4367209",
-   "week": 12,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Greg Dulcich",
-   "slot": "TE",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873089",
-   "game": "NYJ @ MIA",
-   "clock": "3:43 - 1st",
-   "quarter": 1
+   "clock": "12:50 - 2nd",
+   "quarter": 2
   },
   {
    "id": "12-2-3116365",
@@ -756,8 +726,8 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "End of 1st",
-   "quarter": 1
+   "clock": "10:49 - 2nd",
+   "quarter": 2
   },
   {
    "id": "12-2-4686422",
@@ -771,8 +741,8 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "End of 1st",
-   "quarter": 1
+   "clock": "10:49 - 2nd",
+   "quarter": 2
   },
   {
    "id": "12-7-4429615",
@@ -786,9 +756,9 @@
    "points": 0.0,
    "gameId": "401873085",
    "game": "BAL @ HOU",
-   "clock": "End of 1st",
-   "quarter": 1
+   "clock": "10:49 - 2nd",
+   "quarter": 2
   }
  ],
- "updated": "2026-11-29T18:45:12Z"
+ "updated": "2026-11-29T19:00:28Z"
 }
