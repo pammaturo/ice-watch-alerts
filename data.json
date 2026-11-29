@@ -591,8 +591,53 @@
    "points": 0.0,
    "gameId": "401873087",
    "game": "NO @ CIN",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "7:57 - 3rd",
+   "quarter": 3
+  },
+  {
+   "id": "12-10-4361409",
+   "week": 12,
+   "teamId": 10,
+   "team": "Arizona Diamondbacks",
+   "owner": "Daniel Kelly",
+   "player": "Jahan Dotson",
+   "slot": "WR",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873084",
+   "game": "ATL @ MIN",
+   "clock": "13:10 - 3rd",
+   "quarter": 3
+  },
+  {
+   "id": "12-2-3116365",
+   "week": 12,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Mark Andrews",
+   "slot": "TE",
+   "nfl": "BAL",
+   "points": 0.0,
+   "gameId": "401873085",
+   "game": "BAL @ HOU",
+   "clock": "15:00 - 3rd",
+   "quarter": 3
+  },
+  {
+   "id": "12-2-4686422",
+   "week": 12,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Xavier Hutchinson",
+   "slot": "FLEX",
+   "nfl": "HOU",
+   "points": 0.0,
+   "gameId": "401873085",
+   "game": "BAL @ HOU",
+   "clock": "15:00 - 3rd",
+   "quarter": 3
   },
   {
    "id": "12-16-4429160",
@@ -606,7 +651,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "1:51 - 2nd",
+   "clock": "0:06 - 2nd",
    "quarter": 2
   },
   {
@@ -621,21 +666,6 @@
    "points": 0.0,
    "gameId": "401873088",
    "game": "NYG @ IND",
-   "clock": "0:11 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-10-4361409",
-   "week": 12,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Jahan Dotson",
-   "slot": "WR",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873084",
-   "game": "ATL @ MIN",
    "clock": "Halftime",
    "quarter": 2
   },
@@ -651,39 +681,9 @@
    "points": 0.0,
    "gameId": "401873089",
    "game": "NYJ @ MIA",
-   "clock": "1:51 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-2-3116365",
-   "week": 12,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Mark Andrews",
-   "slot": "TE",
-   "nfl": "BAL",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "0:12 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "12-2-4686422",
-   "week": 12,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Xavier Hutchinson",
-   "slot": "FLEX",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873085",
-   "game": "BAL @ HOU",
-   "clock": "0:12 - 2nd",
+   "clock": "0:06 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-11-29T19:30:17Z"
+ "updated": "2026-11-29T19:45:18Z"
 }
