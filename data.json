@@ -606,21 +606,6 @@
  ],
  "live": [
   {
-   "id": "12-12-4258620",
-   "week": 12,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Andre Szmyt",
-   "slot": "K",
-   "nfl": "CLE",
-   "points": 0.0,
-   "gameId": "401873086",
-   "game": "LV @ CLE",
-   "clock": "9:04 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "12-5-4249087",
    "week": 12,
    "teamId": 5,
@@ -632,9 +617,9 @@
    "points": 0.0,
    "gameId": "401873086",
    "game": "LV @ CLE",
-   "clock": "9:04 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-11-30T02:15:19Z"
+ "updated": "2026-11-30T02:30:18Z"
 }
