@@ -604,22 +604,6 @@
    "status": "Inactive"
   }
  ],
- "live": [
-  {
-   "id": "12-5-4249087",
-   "week": 12,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "Matt Gay",
-   "slot": "K",
-   "nfl": "LV",
-   "points": 0.0,
-   "gameId": "401873086",
-   "game": "LV @ CLE",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  }
- ],
- "updated": "2026-11-30T02:30:18Z"
+ "live": [],
+ "updated": "2026-11-30T02:41:25Z"
 }
