@@ -604,22 +604,6 @@
    "status": "Inactive"
   }
  ],
- "live": [
-  {
-   "id": "12-15-16737",
-   "week": 12,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Mike Evans",
-   "slot": "WR",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873091",
-   "game": "SEA @ SF",
-   "clock": "11:59 - 4th",
-   "quarter": 4
-  }
- ],
- "updated": "2026-11-30T00:00:20Z"
+ "live": [],
+ "updated": "2026-11-30T00:15:16Z"
 }
