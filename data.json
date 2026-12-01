@@ -604,6 +604,52 @@
    "status": "Inactive"
   }
  ],
- "live": [],
- "updated": "2026-11-30T02:41:25Z"
+ "live": [
+  {
+   "id": "12-1-3150744",
+   "week": 12,
+   "teamId": 1,
+   "team": "May I Take Your Hat Sir",
+   "owner": "Adam Wernoch",
+   "player": "Chase McLaughlin",
+   "slot": "K",
+   "nfl": "TB",
+   "points": 0.0,
+   "gameId": "401873094",
+   "game": "CAR @ TB",
+   "clock": "7:25 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "12-15-4695883",
+   "week": 12,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Jalen Coker",
+   "slot": "WR",
+   "nfl": "CAR",
+   "points": 0.0,
+   "gameId": "401873094",
+   "game": "CAR @ TB",
+   "clock": "7:25 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "12-12-4372780",
+   "week": 12,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Tommy Tremble",
+   "slot": "TE",
+   "nfl": "CAR",
+   "points": 0.0,
+   "gameId": "401873094",
+   "game": "CAR @ TB",
+   "clock": "7:25 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-01T01:30:19Z"
 }
