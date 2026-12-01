@@ -606,21 +606,6 @@
  ],
  "live": [
   {
-   "id": "12-1-3150744",
-   "week": 12,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "Chase McLaughlin",
-   "slot": "K",
-   "nfl": "TB",
-   "points": 0.0,
-   "gameId": "401873094",
-   "game": "CAR @ TB",
-   "clock": "Halftime",
-   "quarter": 2
-  },
-  {
    "id": "12-12-4372780",
    "week": 12,
    "teamId": 12,
@@ -632,9 +617,9 @@
    "points": 0.0,
    "gameId": "401873094",
    "game": "CAR @ TB",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "14:45 - 3rd",
+   "quarter": 3
   }
  ],
- "updated": "2026-12-01T02:45:14Z"
+ "updated": "2026-12-01T03:00:19Z"
 }
