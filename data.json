@@ -604,22 +604,6 @@
    "status": "Inactive"
   }
  ],
- "live": [
-  {
-   "id": "12-12-4372780",
-   "week": 12,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Tommy Tremble",
-   "slot": "TE",
-   "nfl": "CAR",
-   "points": 0.0,
-   "gameId": "401873094",
-   "game": "CAR @ TB",
-   "clock": "3:01 - 3rd",
-   "quarter": 3
-  }
- ],
- "updated": "2026-12-01T03:30:17Z"
+ "live": [],
+ "updated": "2026-12-01T03:45:24Z"
 }
