@@ -604,6 +604,97 @@
    "status": "Inactive"
   }
  ],
- "live": [],
- "updated": "2026-12-01T14:56:08Z"
+ "live": [
+  {
+   "id": "13-17-4832955",
+   "week": 13,
+   "teamId": 17,
+   "team": "Club La La Land",
+   "owner": "Michael Calamari",
+   "player": "Emmett Johnson",
+   "slot": "FLEX",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873096",
+   "game": "KC @ LAR",
+   "clock": "8:23 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "13-7-3055899",
+   "week": 13,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Harrison Butker",
+   "slot": "K",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873096",
+   "game": "KC @ LAR",
+   "clock": "8:23 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "13-15-15683",
+   "week": 13,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Justin Tucker",
+   "slot": "K",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873096",
+   "game": "KC @ LAR",
+   "clock": "8:23 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "13-17-4430737",
+   "week": 13,
+   "teamId": 17,
+   "team": "Club La La Land",
+   "owner": "Michael Calamari",
+   "player": "Kyren Williams",
+   "slot": "RB",
+   "nfl": "LAR",
+   "points": 0.0,
+   "gameId": "401873096",
+   "game": "KC @ LAR",
+   "clock": "8:23 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "13-2-4428331",
+   "week": 13,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Rashee Rice",
+   "slot": "WR",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873096",
+   "game": "KC @ LAR",
+   "clock": "8:23 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "13-9-15847",
+   "week": 13,
+   "teamId": 9,
+   "team": "Fenway Food Smugglers",
+   "owner": "John O'Friel",
+   "player": "Travis Kelce",
+   "slot": "TE",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873096",
+   "game": "KC @ LAR",
+   "clock": "8:23 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-04T01:30:17Z"
 }
