@@ -617,7 +617,7 @@
    "points": 0.0,
    "gameId": "401873096",
    "game": "KC @ LAR",
-   "clock": "8:23 - 1st",
+   "clock": "2:25 - 1st",
    "quarter": 1
   },
   {
@@ -632,7 +632,7 @@
    "points": 0.0,
    "gameId": "401873096",
    "game": "KC @ LAR",
-   "clock": "8:23 - 1st",
+   "clock": "2:25 - 1st",
    "quarter": 1
   },
   {
@@ -647,7 +647,7 @@
    "points": 0.0,
    "gameId": "401873096",
    "game": "KC @ LAR",
-   "clock": "8:23 - 1st",
+   "clock": "2:25 - 1st",
    "quarter": 1
   },
   {
@@ -662,39 +662,9 @@
    "points": 0.0,
    "gameId": "401873096",
    "game": "KC @ LAR",
-   "clock": "8:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-2-4428331",
-   "week": 13,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Rashee Rice",
-   "slot": "WR",
-   "nfl": "KC",
-   "points": 0.0,
-   "gameId": "401873096",
-   "game": "KC @ LAR",
-   "clock": "8:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-9-15847",
-   "week": 13,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Travis Kelce",
-   "slot": "TE",
-   "nfl": "KC",
-   "points": 0.0,
-   "gameId": "401873096",
-   "game": "KC @ LAR",
-   "clock": "8:23 - 1st",
+   "clock": "2:25 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-04T01:30:17Z"
+ "updated": "2026-12-04T01:45:14Z"
 }
