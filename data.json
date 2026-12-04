@@ -602,9 +602,7 @@
    "points": 0.0,
    "gameId": "401873089",
    "status": "Inactive"
-  }
- ],
- "live": [
+  },
   {
    "id": "13-7-3055899",
    "week": 13,
@@ -616,10 +614,9 @@
    "nfl": "KC",
    "points": 0.0,
    "gameId": "401873096",
-   "game": "KC @ LAR",
-   "clock": "2:00 - 4th",
-   "quarter": 4
+   "status": "Inactive"
   }
  ],
- "updated": "2026-12-04T04:00:21Z"
+ "live": [],
+ "updated": "2026-12-04T04:15:15Z"
 }
