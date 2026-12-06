@@ -682,7 +682,7 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "12:09 - 2nd",
+   "clock": "6:24 - 2nd",
    "quarter": 2
   },
   {
@@ -697,39 +697,9 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "12:09 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "13-7-4682745",
-   "week": 13,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Jaylen Wright",
-   "slot": "RB",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873103",
-   "game": "MIA @ DEN",
-   "clock": "4:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "13-7-2991662",
-   "week": 13,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Mack Hollins",
-   "slot": "WR",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873105",
-   "game": "BUF @ NE",
-   "clock": "13:19 - 2nd",
+   "clock": "6:24 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-06T22:15:14Z"
+ "updated": "2026-12-06T22:30:16Z"
 }
