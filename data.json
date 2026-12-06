@@ -619,6 +619,96 @@
  ],
  "live": [
   {
+   "id": "13-11-4361370",
+   "week": 13,
+   "teamId": 11,
+   "team": "Toronto Tricerit!ts",
+   "owner": "John Tagios",
+   "player": "Chris Olave",
+   "slot": "WR",
+   "nfl": "NO",
+   "points": 0.0,
+   "gameId": "401873099",
+   "game": "GB @ NO",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "13-9-4569559",
+   "week": 13,
+   "teamId": 9,
+   "team": "Fenway Food Smugglers",
+   "owner": "John O'Friel",
+   "player": "Devaughn Vele",
+   "slot": "WR",
+   "nfl": "NO",
+   "points": 0.0,
+   "gameId": "401873099",
+   "game": "GB @ NO",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "13-2-4426388",
+   "week": 13,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Jameson Williams",
+   "slot": "WR",
+   "nfl": "DET",
+   "points": 0.0,
+   "gameId": "401873098",
+   "game": "DET @ ATL",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "13-15-4360423",
+   "week": 13,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Michael Penix Jr.",
+   "slot": "QB",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873098",
+   "game": "DET @ ATL",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "13-2-3116164",
+   "week": 13,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Mike Gesicki",
+   "slot": "TE",
+   "nfl": "CIN",
+   "points": 0.0,
+   "gameId": "401873097",
+   "game": "CIN @ CLE",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "13-3-4685702",
+   "week": 13,
+   "teamId": 3,
+   "team": "The Ball $acks",
+   "owner": "Patrick Ammaturo",
+   "player": "Quinshon Judkins",
+   "slot": "RB",
+   "nfl": "CLE",
+   "points": 0.0,
+   "gameId": "401873097",
+   "game": "CIN @ CLE",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
    "id": "13-14-4430871",
    "week": 13,
    "teamId": 14,
@@ -630,7 +720,7 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
-   "clock": "15:00 - 2nd",
+   "clock": "10:30 - 2nd",
    "quarter": 2
   },
   {
@@ -645,6 +735,21 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
+   "clock": "10:30 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "13-11-4572680",
+   "week": 13,
+   "teamId": 11,
+   "team": "Toronto Tricerit!ts",
+   "owner": "John Tagios",
+   "player": "Tucker Kraft",
+   "slot": "TE",
+   "nfl": "GB",
+   "points": 0.0,
+   "gameId": "401873099",
+   "game": "GB @ NO",
    "clock": "15:00 - 2nd",
    "quarter": 2
   },
@@ -660,7 +765,7 @@
    "points": -1.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
+   "clock": "0:30 - 1st",
    "quarter": 1
   },
   {
@@ -675,7 +780,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
+   "clock": "0:30 - 1st",
    "quarter": 1
   },
   {
@@ -690,7 +795,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "6:46 - 1st",
+   "clock": "1:30 - 1st",
    "quarter": 1
   },
   {
@@ -705,7 +810,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
+   "clock": "0:30 - 1st",
    "quarter": 1
   },
   {
@@ -720,67 +825,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "6:46 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-11-4361370",
-   "week": 13,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Chris Olave",
-   "slot": "WR",
-   "nfl": "NO",
-   "points": 0.0,
-   "gameId": "401873099",
-   "game": "GB @ NO",
-   "clock": "4:57 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-5-3117251",
-   "week": 13,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "Christian McCaffrey",
-   "slot": "RB",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873095",
-   "game": "SF @ NYG",
-   "clock": "6:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-9-4569559",
-   "week": 13,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Devaughn Vele",
-   "slot": "WR",
-   "nfl": "NO",
-   "points": 0.0,
-   "gameId": "401873099",
-   "game": "GB @ NO",
-   "clock": "4:57 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-14-4426502",
-   "week": 13,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Drake London",
-   "slot": "FLEX",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873098",
-   "game": "DET @ ATL",
-   "clock": "7:04 - 1st",
+   "clock": "1:30 - 1st",
    "quarter": 1
   },
   {
@@ -795,7 +840,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "6:46 - 1st",
+   "clock": "1:30 - 1st",
    "quarter": 1
   },
   {
@@ -810,37 +855,7 @@
    "points": 0.0,
    "gameId": "401873095",
    "game": "SF @ NYG",
-   "clock": "6:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-2-4426388",
-   "week": 13,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Jameson Williams",
-   "slot": "WR",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873098",
-   "game": "DET @ ATL",
-   "clock": "7:04 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-14-4426348",
-   "week": 13,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Jayden Daniels",
-   "slot": "QB",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873102",
-   "game": "WSH @ TEN",
-   "clock": "6:46 - 1st",
+   "clock": "1:30 - 1st",
    "quarter": 1
   },
   {
@@ -855,52 +870,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-11-4608686",
-   "week": 13,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Kyle Monangai",
-   "slot": "FLEX",
-   "nfl": "CHI",
-   "points": 0.0,
-   "gameId": "401873100",
-   "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-15-4360423",
-   "week": 13,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Michael Penix Jr.",
-   "slot": "QB",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873098",
-   "game": "DET @ ATL",
-   "clock": "7:04 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-2-3116164",
-   "week": 13,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Mike Gesicki",
-   "slot": "TE",
-   "nfl": "CIN",
-   "points": 0.0,
-   "gameId": "401873097",
-   "game": "CIN @ CLE",
-   "clock": "6:52 - 1st",
+   "clock": "0:30 - 1st",
    "quarter": 1
   },
   {
@@ -915,22 +885,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-3-4685702",
-   "week": 13,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Quinshon Judkins",
-   "slot": "RB",
-   "nfl": "CLE",
-   "points": 0.0,
-   "gameId": "401873097",
-   "game": "CIN @ CLE",
-   "clock": "6:52 - 1st",
+   "clock": "0:30 - 1st",
    "quarter": 1
   },
   {
@@ -945,7 +900,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "6:46 - 1st",
+   "clock": "1:30 - 1st",
    "quarter": 1
   },
   {
@@ -960,7 +915,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
+   "clock": "0:30 - 1st",
    "quarter": 1
   },
   {
@@ -975,39 +930,9 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "3:42 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-14-2976212",
-   "week": 13,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Stefon Diggs",
-   "slot": "WR",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873102",
-   "game": "WSH @ TEN",
-   "clock": "6:46 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-11-4572680",
-   "week": 13,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Tucker Kraft",
-   "slot": "TE",
-   "nfl": "GB",
-   "points": 0.0,
-   "gameId": "401873099",
-   "game": "GB @ NO",
-   "clock": "4:57 - 1st",
+   "clock": "0:30 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-06T18:30:17Z"
+ "updated": "2026-12-06T18:45:13Z"
 }
