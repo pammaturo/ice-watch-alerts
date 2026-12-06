@@ -671,21 +671,6 @@
  ],
  "live": [
   {
-   "id": "13-7-4682745",
-   "week": 13,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Jaylen Wright",
-   "slot": "RB",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873103",
-   "game": "MIA @ DEN",
-   "clock": "10:23 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "13-3-2576925",
    "week": 13,
    "teamId": 3,
@@ -697,8 +682,8 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "1:06 - 1st",
-   "quarter": 1
+   "clock": "12:09 - 2nd",
+   "quarter": 2
   },
   {
    "id": "13-15-4695883",
@@ -712,8 +697,23 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "1:06 - 1st",
-   "quarter": 1
+   "clock": "12:09 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "13-7-4682745",
+   "week": 13,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Jaylen Wright",
+   "slot": "RB",
+   "nfl": "MIA",
+   "points": 0.0,
+   "gameId": "401873103",
+   "game": "MIA @ DEN",
+   "clock": "4:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "13-7-2991662",
@@ -727,24 +727,9 @@
    "points": 0.0,
    "gameId": "401873105",
    "game": "BUF @ NE",
-   "clock": "1:59 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-5-4685472",
-   "week": 13,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "Tetairoa McMillan",
-   "slot": "WR",
-   "nfl": "CAR",
-   "points": 0.0,
-   "gameId": "401873106",
-   "game": "CAR @ MIN",
-   "clock": "1:06 - 1st",
-   "quarter": 1
+   "clock": "13:19 - 2nd",
+   "quarter": 2
   }
  ],
- "updated": "2026-12-06T22:00:19Z"
+ "updated": "2026-12-06T22:15:14Z"
 }
