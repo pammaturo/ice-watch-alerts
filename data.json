@@ -669,22 +669,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "13-15-4695883",
-   "week": 13,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Jalen Coker",
-   "slot": "WR",
-   "nfl": "CAR",
-   "points": 0.0,
-   "gameId": "401873106",
-   "game": "CAR @ MIN",
-   "clock": "11:43 - 3rd",
-   "quarter": 3
-  }
- ],
- "updated": "2026-12-06T23:15:12Z"
+ "live": [],
+ "updated": "2026-12-06T23:30:25Z"
 }
