@@ -630,7 +630,22 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "14:03 - 4th",
+   "clock": "9:34 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "13-15-4360423",
+   "week": 13,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Michael Penix Jr.",
+   "slot": "QB",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873098",
+   "game": "DET @ ATL",
+   "clock": "14:20 - 4th",
    "quarter": 4
   },
   {
@@ -645,7 +660,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "14:03 - 4th",
+   "clock": "9:34 - 4th",
    "quarter": 4
   },
   {
@@ -660,7 +675,7 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
-   "clock": "14:49 - 4th",
+   "clock": "6:58 - 4th",
    "quarter": 4
   },
   {
@@ -675,53 +690,8 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
-   "clock": "14:49 - 4th",
+   "clock": "6:58 - 4th",
    "quarter": 4
-  },
-  {
-   "id": "13-2-4426388",
-   "week": 13,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Jameson Williams",
-   "slot": "WR",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873098",
-   "game": "DET @ ATL",
-   "clock": "5:49 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "13-1-4879194",
-   "week": 13,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "Josh Cameron",
-   "slot": "WR",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873100",
-   "game": "JAX @ CHI",
-   "clock": "9:13 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "13-15-4360423",
-   "week": 13,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Michael Penix Jr.",
-   "slot": "QB",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873098",
-   "game": "DET @ ATL",
-   "clock": "5:49 - 3rd",
-   "quarter": 3
   },
   {
    "id": "13-15-4685504",
@@ -735,9 +705,9 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "9:13 - 3rd",
+   "clock": "2:09 - 3rd",
    "quarter": 3
   }
  ],
- "updated": "2026-12-06T20:15:14Z"
+ "updated": "2026-12-06T20:30:16Z"
 }
