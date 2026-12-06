@@ -619,21 +619,6 @@
  ],
  "live": [
   {
-   "id": "13-5-17427",
-   "week": 13,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "Cairo Santos",
-   "slot": "K",
-   "nfl": "CHI",
-   "points": 0.0,
-   "gameId": "401873100",
-   "game": "JAX @ CHI",
-   "clock": "4:43 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "13-7-4360635",
    "week": 13,
    "teamId": 7,
@@ -645,7 +630,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "3:16 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -660,22 +645,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "3:16 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "13-5-3040151",
-   "week": 13,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "George Kittle",
-   "slot": "TE",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873095",
-   "game": "SF @ NYG",
-   "clock": "2:06 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -690,7 +660,7 @@
    "points": 0.0,
    "gameId": "401873098",
    "game": "DET @ ATL",
-   "clock": "6:34 - 2nd",
+   "clock": "0:41 - 2nd",
    "quarter": 2
   },
   {
@@ -705,7 +675,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "4:43 - 2nd",
+   "clock": "0:28 - 2nd",
    "quarter": 2
   },
   {
@@ -720,7 +690,7 @@
    "points": 0.0,
    "gameId": "401873098",
    "game": "DET @ ATL",
-   "clock": "6:34 - 2nd",
+   "clock": "0:41 - 2nd",
    "quarter": 2
   },
   {
@@ -735,22 +705,7 @@
    "points": 0.0,
    "gameId": "401873097",
    "game": "CIN @ CLE",
-   "clock": "5:19 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "13-12-4686248",
-   "week": 13,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Nate Boerkircher",
-   "slot": "TE",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873100",
-   "game": "JAX @ CHI",
-   "clock": "4:43 - 2nd",
+   "clock": "0:52 - 2nd",
    "quarter": 2
   },
   {
@@ -765,7 +720,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "3:16 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -780,7 +735,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "4:43 - 2nd",
+   "clock": "0:28 - 2nd",
    "quarter": 2
   },
   {
@@ -795,7 +750,7 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
-   "clock": "1:16 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -810,9 +765,9 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
-   "clock": "1:16 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-12-06T19:15:14Z"
+ "updated": "2026-12-06T19:30:22Z"
 }
