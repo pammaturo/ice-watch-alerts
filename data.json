@@ -604,6 +604,19 @@
    "status": "Inactive"
   },
   {
+   "id": "13-14-4430871",
+   "week": 13,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Sean Tucker",
+   "slot": "RB",
+   "nfl": "TB",
+   "points": 0.0,
+   "gameId": "401873101",
+   "status": "Played"
+  },
+  {
    "id": "13-7-3055899",
    "week": 13,
    "teamId": 7,
@@ -615,6 +628,19 @@
    "points": 0.0,
    "gameId": "401873096",
    "status": "Inactive"
+  },
+  {
+   "id": "13-8-4697815",
+   "week": 13,
+   "teamId": 8,
+   "team": "BJ's Ferguson",
+   "owner": "David Smeriglio",
+   "player": "Rachaad White",
+   "slot": "RB",
+   "nfl": "WSH",
+   "points": 0.0,
+   "gameId": "401873102",
+   "status": "Played"
   }
  ],
  "live": [
@@ -630,22 +656,7 @@
    "points": 0.0,
    "gameId": "401873098",
    "game": "DET @ ATL",
-   "clock": "6:52 - 4th",
-   "quarter": 4
-  },
-  {
-   "id": "13-8-4697815",
-   "week": 13,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Rachaad White",
-   "slot": "RB",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873102",
-   "game": "WSH @ TEN",
-   "clock": "2:35 - 4th",
+   "clock": "3:06 - 4th",
    "quarter": 4
   },
   {
@@ -660,24 +671,9 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "10:18 - 4th",
-   "quarter": 4
-  },
-  {
-   "id": "13-14-4430871",
-   "week": 13,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Sean Tucker",
-   "slot": "RB",
-   "nfl": "TB",
-   "points": 0.0,
-   "gameId": "401873101",
-   "game": "LAC @ TB",
-   "clock": "3:32 - 4th",
+   "clock": "4:09 - 4th",
    "quarter": 4
   }
  ],
- "updated": "2026-12-06T20:45:12Z"
+ "updated": "2026-12-06T21:00:26Z"
 }
