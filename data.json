@@ -671,21 +671,6 @@
  ],
  "live": [
   {
-   "id": "13-3-2576925",
-   "week": 13,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Darren Waller",
-   "slot": "TE",
-   "nfl": "CAR",
-   "points": 0.0,
-   "gameId": "401873106",
-   "game": "CAR @ MIN",
-   "clock": "Halftime",
-   "quarter": 2
-  },
-  {
    "id": "13-15-4695883",
    "week": 13,
    "teamId": 15,
@@ -697,9 +682,9 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "11:43 - 3rd",
+   "quarter": 3
   }
  ],
- "updated": "2026-12-06T23:00:25Z"
+ "updated": "2026-12-06T23:15:12Z"
 }
