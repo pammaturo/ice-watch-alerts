@@ -619,21 +619,6 @@
  ],
  "live": [
   {
-   "id": "13-14-4686361",
-   "week": 13,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Cam Little",
-   "slot": "K",
-   "nfl": "JAX",
-   "points": -1.0,
-   "gameId": "401873100",
-   "game": "JAX @ CHI",
-   "clock": "9:41 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "13-5-17427",
    "week": 13,
    "teamId": 5,
@@ -645,7 +630,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "9:41 - 2nd",
+   "clock": "4:43 - 2nd",
    "quarter": 2
   },
   {
@@ -660,22 +645,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "10:50 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "13-9-4569559",
-   "week": 13,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Devaughn Vele",
-   "slot": "WR",
-   "nfl": "NO",
-   "points": 0.0,
-   "gameId": "401873099",
-   "game": "GB @ NO",
-   "clock": "7:26 - 2nd",
+   "clock": "3:16 - 2nd",
    "quarter": 2
   },
   {
@@ -690,7 +660,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "10:50 - 2nd",
+   "clock": "3:16 - 2nd",
    "quarter": 2
   },
   {
@@ -705,7 +675,7 @@
    "points": 0.0,
    "gameId": "401873095",
    "game": "SF @ NYG",
-   "clock": "10:14 - 2nd",
+   "clock": "2:06 - 2nd",
    "quarter": 2
   },
   {
@@ -720,7 +690,7 @@
    "points": 0.0,
    "gameId": "401873098",
    "game": "DET @ ATL",
-   "clock": "9:34 - 2nd",
+   "clock": "6:34 - 2nd",
    "quarter": 2
   },
   {
@@ -735,7 +705,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "9:41 - 2nd",
+   "clock": "4:43 - 2nd",
    "quarter": 2
   },
   {
@@ -750,7 +720,7 @@
    "points": 0.0,
    "gameId": "401873098",
    "game": "DET @ ATL",
-   "clock": "9:34 - 2nd",
+   "clock": "6:34 - 2nd",
    "quarter": 2
   },
   {
@@ -765,7 +735,7 @@
    "points": 0.0,
    "gameId": "401873097",
    "game": "CIN @ CLE",
-   "clock": "12:24 - 2nd",
+   "clock": "5:19 - 2nd",
    "quarter": 2
   },
   {
@@ -780,22 +750,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "9:41 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "13-3-4685702",
-   "week": 13,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Quinshon Judkins",
-   "slot": "RB",
-   "nfl": "CLE",
-   "points": 0.0,
-   "gameId": "401873097",
-   "game": "CIN @ CLE",
-   "clock": "12:24 - 2nd",
+   "clock": "4:43 - 2nd",
    "quarter": 2
   },
   {
@@ -810,7 +765,7 @@
    "points": 0.0,
    "gameId": "401873102",
    "game": "WSH @ TEN",
-   "clock": "10:50 - 2nd",
+   "clock": "3:16 - 2nd",
    "quarter": 2
   },
   {
@@ -825,7 +780,7 @@
    "points": 0.0,
    "gameId": "401873100",
    "game": "JAX @ CHI",
-   "clock": "9:41 - 2nd",
+   "clock": "4:43 - 2nd",
    "quarter": 2
   },
   {
@@ -840,7 +795,7 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
-   "clock": "5:05 - 2nd",
+   "clock": "1:16 - 2nd",
    "quarter": 2
   },
   {
@@ -855,9 +810,9 @@
    "points": 0.0,
    "gameId": "401873101",
    "game": "LAC @ TB",
-   "clock": "5:05 - 2nd",
+   "clock": "1:16 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-06T19:00:23Z"
+ "updated": "2026-12-06T19:15:14Z"
 }
