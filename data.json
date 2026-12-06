@@ -679,11 +679,11 @@
    "player": "Jaylen Wright",
    "slot": "RB",
    "nfl": "MIA",
-   "points": -0.2,
+   "points": 0.0,
    "gameId": "401873103",
    "game": "MIA @ DEN",
-   "clock": "2:16 - 1st",
-   "quarter": 1
+   "clock": "14:21 - 2nd",
+   "quarter": 2
   },
   {
    "id": "13-14-4385690",
@@ -697,7 +697,7 @@
    "points": 0.0,
    "gameId": "401873105",
    "game": "BUF @ NE",
-   "clock": "13:08 - 1st",
+   "clock": "9:52 - 1st",
    "quarter": 1
   },
   {
@@ -712,7 +712,7 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "12:19 - 1st",
+   "clock": "6:43 - 1st",
    "quarter": 1
   },
   {
@@ -727,7 +727,7 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "12:19 - 1st",
+   "clock": "6:43 - 1st",
    "quarter": 1
   },
   {
@@ -742,22 +742,7 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "12:19 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-3-4373678",
-   "week": 13,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Khalil Shakir",
-   "slot": "FLEX",
-   "nfl": "BUF",
-   "points": 0.0,
-   "gameId": "401873105",
-   "game": "BUF @ NE",
-   "clock": "13:08 - 1st",
+   "clock": "6:43 - 1st",
    "quarter": 1
   },
   {
@@ -772,7 +757,7 @@
    "points": 0.0,
    "gameId": "401873105",
    "game": "BUF @ NE",
-   "clock": "13:08 - 1st",
+   "clock": "9:52 - 1st",
    "quarter": 1
   },
   {
@@ -787,24 +772,9 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "12:19 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-16-4567104",
-   "week": 13,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Will Reichard",
-   "slot": "K",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873106",
-   "game": "CAR @ MIN",
-   "clock": "12:19 - 1st",
+   "clock": "6:43 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-06T21:30:15Z"
+ "updated": "2026-12-06T21:45:12Z"
 }
