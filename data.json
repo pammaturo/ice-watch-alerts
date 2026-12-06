@@ -682,23 +682,8 @@
    "points": 0.0,
    "gameId": "401873103",
    "game": "MIA @ DEN",
-   "clock": "14:21 - 2nd",
+   "clock": "10:23 - 2nd",
    "quarter": 2
-  },
-  {
-   "id": "13-14-4385690",
-   "week": 13,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Dalton Kincaid",
-   "slot": "TE",
-   "nfl": "BUF",
-   "points": 0.0,
-   "gameId": "401873105",
-   "game": "BUF @ NE",
-   "clock": "9:52 - 1st",
-   "quarter": 1
   },
   {
    "id": "13-3-2576925",
@@ -712,7 +697,7 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "6:43 - 1st",
+   "clock": "1:06 - 1st",
    "quarter": 1
   },
   {
@@ -727,22 +712,7 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "6:43 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-11-4262921",
-   "week": 13,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Justin Jefferson",
-   "slot": "WR",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873106",
-   "game": "CAR @ MIN",
-   "clock": "6:43 - 1st",
+   "clock": "1:06 - 1st",
    "quarter": 1
   },
   {
@@ -757,7 +727,7 @@
    "points": 0.0,
    "gameId": "401873105",
    "game": "BUF @ NE",
-   "clock": "9:52 - 1st",
+   "clock": "1:59 - 1st",
    "quarter": 1
   },
   {
@@ -772,9 +742,9 @@
    "points": 0.0,
    "gameId": "401873106",
    "game": "CAR @ MIN",
-   "clock": "6:43 - 1st",
+   "clock": "1:06 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-06T21:45:12Z"
+ "updated": "2026-12-06T22:00:19Z"
 }
