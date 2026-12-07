@@ -669,22 +669,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "13-11-2971573",
-   "week": 13,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Ka'imi Fairbairn",
-   "slot": "K",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873107",
-   "game": "HOU @ PIT",
-   "clock": "1:16 - 2nd",
-   "quarter": 2
-  }
- ],
- "updated": "2026-12-07T02:30:17Z"
+ "live": [],
+ "updated": "2026-12-07T02:45:14Z"
 }
