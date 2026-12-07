@@ -682,22 +682,7 @@
    "points": -0.1,
    "gameId": "401873107",
    "game": "HOU @ PIT",
-   "clock": "10:54 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-3-4047650",
-   "week": 13,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "DK Metcalf",
-   "slot": "WR",
-   "nfl": "PIT",
-   "points": 0.0,
-   "gameId": "401873107",
-   "game": "HOU @ PIT",
-   "clock": "10:54 - 1st",
+   "clock": "6:40 - 1st",
    "quarter": 1
   },
   {
@@ -712,7 +697,7 @@
    "points": 0.0,
    "gameId": "401873107",
    "game": "HOU @ PIT",
-   "clock": "10:54 - 1st",
+   "clock": "6:40 - 1st",
    "quarter": 1
   },
   {
@@ -727,7 +712,7 @@
    "points": 0.0,
    "gameId": "401873107",
    "game": "HOU @ PIT",
-   "clock": "10:54 - 1st",
+   "clock": "6:40 - 1st",
    "quarter": 1
   },
   {
@@ -742,7 +727,7 @@
    "points": 0.0,
    "gameId": "401873107",
    "game": "HOU @ PIT",
-   "clock": "10:54 - 1st",
+   "clock": "6:40 - 1st",
    "quarter": 1
   },
   {
@@ -757,24 +742,9 @@
    "points": 0.0,
    "gameId": "401873107",
    "game": "HOU @ PIT",
-   "clock": "10:54 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "13-14-4429059",
-   "week": 13,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Woody Marks",
-   "slot": "RB",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873107",
-   "game": "HOU @ PIT",
-   "clock": "10:54 - 1st",
+   "clock": "6:40 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-07T01:30:16Z"
+ "updated": "2026-12-07T01:45:14Z"
 }
