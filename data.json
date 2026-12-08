@@ -669,22 +669,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "13-3-4426354",
-   "week": 13,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "George Pickens",
-   "slot": "WR",
-   "nfl": "DAL",
-   "points": 0.0,
-   "gameId": "401873108",
-   "game": "DAL @ SEA",
-   "clock": "10:28 - 1st",
-   "quarter": 1
-  }
- ],
- "updated": "2026-12-08T01:30:16Z"
+ "live": [],
+ "updated": "2026-12-08T01:45:12Z"
 }
