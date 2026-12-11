@@ -916,22 +916,6 @@
    "status": "Empty slot"
   }
  ],
- "live": [
-  {
-   "id": "14-16-4567104",
-   "week": 14,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Will Reichard",
-   "slot": "K",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873109",
-   "game": "MIN @ NE",
-   "clock": "10:42 - 3rd",
-   "quarter": 3
-  }
- ],
- "updated": "2026-12-11T03:00:19Z"
+ "live": [],
+ "updated": "2026-12-11T03:15:25Z"
 }
