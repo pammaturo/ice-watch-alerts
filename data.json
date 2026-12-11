@@ -918,21 +918,6 @@
  ],
  "live": [
   {
-   "id": "14-13-3042519",
-   "week": 14,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Aaron Jones Sr.",
-   "slot": "RB",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873109",
-   "game": "MIN @ NE",
-   "clock": "5:47 - 1st",
-   "quarter": 1
-  },
-  {
    "id": "14-1-4427095",
    "week": 14,
    "teamId": 1,
@@ -944,8 +929,8 @@
    "points": 0.0,
    "gameId": "401873109",
    "game": "MIN @ NE",
-   "clock": "5:47 - 1st",
-   "quarter": 1
+   "clock": "14:07 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-13-3046439",
@@ -959,23 +944,8 @@
    "points": 0.0,
    "gameId": "401873109",
    "game": "MIN @ NE",
-   "clock": "5:47 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-7-2991662",
-   "week": 14,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Mack Hollins",
-   "slot": "WR",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873109",
-   "game": "MIN @ NE",
-   "clock": "5:47 - 1st",
-   "quarter": 1
+   "clock": "14:07 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-16-4567104",
@@ -989,9 +959,9 @@
    "points": 0.0,
    "gameId": "401873109",
    "game": "MIN @ NE",
-   "clock": "5:47 - 1st",
-   "quarter": 1
+   "clock": "14:07 - 2nd",
+   "quarter": 2
   }
  ],
- "updated": "2026-12-11T01:30:18Z"
+ "updated": "2026-12-11T01:45:13Z"
 }
