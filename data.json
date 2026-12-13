@@ -929,23 +929,8 @@
    "points": 0.0,
    "gameId": "401873111",
    "game": "CHI @ MIA",
-   "clock": "Halftime",
-   "quarter": 2
-  },
-  {
-   "id": "14-3-2576925",
-   "week": 14,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Darren Waller",
-   "slot": "TE",
-   "nfl": "CAR",
-   "points": 0.0,
-   "gameId": "401873115",
-   "game": "NO @ CAR",
-   "clock": "1:22 - 2nd",
-   "quarter": 2
+   "clock": "15:00 - 3rd",
+   "quarter": 3
   },
   {
    "id": "14-16-4241478",
@@ -959,8 +944,8 @@
    "points": 0.0,
    "gameId": "401873114",
    "game": "IND @ PHI",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "15:00 - 3rd",
+   "quarter": 3
   },
   {
    "id": "14-1-4688813",
@@ -974,8 +959,8 @@
    "points": 0.0,
    "gameId": "401873119",
    "game": "KC @ CIN",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "13:38 - 3rd",
+   "quarter": 3
   },
   {
    "id": "14-8-4568024",
@@ -989,9 +974,24 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
+   "clock": "12:40 - 3rd",
+   "quarter": 3
+  },
+  {
+   "id": "14-3-2576925",
+   "week": 14,
+   "teamId": 3,
+   "team": "The Ball $acks",
+   "owner": "Patrick Ammaturo",
+   "player": "Darren Waller",
+   "slot": "TE",
+   "nfl": "CAR",
+   "points": 0.0,
+   "gameId": "401873115",
+   "game": "NO @ CAR",
    "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-12-13T19:30:21Z"
+ "updated": "2026-12-13T19:45:15Z"
 }
