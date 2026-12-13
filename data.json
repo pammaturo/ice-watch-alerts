@@ -957,19 +957,19 @@
  ],
  "live": [
   {
-   "id": "14-3-2977187",
+   "id": "14-14-4596334",
    "week": 14,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Cooper Kupp",
-   "slot": "WR",
-   "nfl": "SEA",
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Keaton Mitchell",
+   "slot": "RB",
+   "nfl": "LAC",
    "points": 0.0,
-   "gameId": "401873121",
-   "game": "NYG @ SEA",
-   "clock": "4:47 - 2nd",
-   "quarter": 2
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "15:00 - 3rd",
+   "quarter": 3
   },
   {
    "id": "14-3-4040761",
@@ -983,7 +983,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "4:47 - 2nd",
+   "clock": "0:57 - 2nd",
    "quarter": 2
   },
   {
@@ -998,7 +998,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "4:47 - 2nd",
+   "clock": "0:57 - 2nd",
    "quarter": 2
   },
   {
@@ -1013,22 +1013,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "4:47 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-14-4596334",
-   "week": 14,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Keaton Mitchell",
-   "slot": "RB",
-   "nfl": "LAC",
-   "points": 0.0,
-   "gameId": "401873118",
-   "game": "LAC @ LV",
-   "clock": "0:12 - 2nd",
+   "clock": "0:57 - 2nd",
    "quarter": 2
   },
   {
@@ -1043,24 +1028,9 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "4:47 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-15-16737",
-   "week": 14,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Mike Evans",
-   "slot": "FLEX",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873120",
-   "game": "LAR @ SF",
-   "clock": "3:16 - 2nd",
+   "clock": "0:57 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-13T22:30:22Z"
+ "updated": "2026-12-13T22:45:14Z"
 }
