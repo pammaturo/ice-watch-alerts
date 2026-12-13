@@ -916,6 +916,19 @@
    "status": "Empty slot"
   },
   {
+   "id": "14-1-4259545",
+   "week": 14,
+   "teamId": 1,
+   "team": "May I Take Your Hat Sir",
+   "owner": "Adam Wernoch",
+   "player": "D'Andre Swift",
+   "slot": "RB",
+   "nfl": "CHI",
+   "points": 0.0,
+   "gameId": "401873111",
+   "status": "Inactive"
+  },
+  {
    "id": "14-16-4241478",
    "week": 14,
    "teamId": 16,
@@ -927,23 +940,6 @@
    "points": 0.0,
    "gameId": "401873114",
    "status": "Played"
-  }
- ],
- "live": [
-  {
-   "id": "14-1-4259545",
-   "week": 14,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "D'Andre Swift",
-   "slot": "RB",
-   "nfl": "CHI",
-   "points": 0.0,
-   "gameId": "401873111",
-   "game": "CHI @ MIA",
-   "clock": "2:22 - 4th",
-   "quarter": 4
   },
   {
    "id": "14-3-2576925",
@@ -956,10 +952,100 @@
    "nfl": "CAR",
    "points": 0.0,
    "gameId": "401873115",
-   "game": "NO @ CAR",
-   "clock": "4:15 - 4th",
-   "quarter": 4
+   "status": "Inactive"
   }
  ],
- "updated": "2026-12-13T21:00:24Z"
+ "live": [
+  {
+   "id": "14-12-4890973",
+   "week": 14,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Ashton Jeanty",
+   "slot": "FLEX",
+   "nfl": "LV",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "8:45 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-12-4432665",
+   "week": 14,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Brock Bowers",
+   "slot": "TE",
+   "nfl": "LV",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "8:45 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-12-4362081",
+   "week": 14,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Cameron Dicker",
+   "slot": "K",
+   "nfl": "LAC",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "8:45 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-8-4837248",
+   "week": 14,
+   "teamId": 8,
+   "team": "BJ's Ferguson",
+   "owner": "David Smeriglio",
+   "player": "Fernando Mendoza",
+   "slot": "QB",
+   "nfl": "LV",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "8:45 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-14-4596334",
+   "week": 14,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Keaton Mitchell",
+   "slot": "RB",
+   "nfl": "LAC",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "8:45 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-9-4249087",
+   "week": 14,
+   "teamId": 9,
+   "team": "Fenway Food Smugglers",
+   "owner": "John O'Friel",
+   "player": "Matt Gay",
+   "slot": "K",
+   "nfl": "LV",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "8:45 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-13T21:15:19Z"
 }
