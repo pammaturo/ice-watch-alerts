@@ -918,21 +918,6 @@
  ],
  "live": [
   {
-   "id": "14-14-4426502",
-   "week": 14,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Drake London",
-   "slot": "FLEX",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873110",
-   "game": "ATL @ CLE",
-   "clock": "15:00 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "14-1-3150744",
    "week": 14,
    "teamId": 1,
@@ -944,8 +929,8 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "7:49 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-1-4259545",
@@ -959,8 +944,8 @@
    "points": 0.0,
    "gameId": "401873111",
    "game": "CHI @ MIA",
-   "clock": "4:36 - 1st",
-   "quarter": 1
+   "clock": "13:37 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-3-2576925",
@@ -974,8 +959,8 @@
    "points": 0.0,
    "gameId": "401873115",
    "game": "NO @ CAR",
-   "clock": "4:21 - 1st",
-   "quarter": 1
+   "clock": "14:18 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-16-4241478",
@@ -989,8 +974,23 @@
    "points": 0.0,
    "gameId": "401873114",
    "game": "IND @ PHI",
-   "clock": "2:04 - 1st",
-   "quarter": 1
+   "clock": "11:13 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "14-14-4426502",
+   "week": 14,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Drake London",
+   "slot": "FLEX",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873110",
+   "game": "ATL @ CLE",
+   "clock": "10:54 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-13-4567750",
@@ -1004,8 +1004,8 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "7:49 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-17-4832955",
@@ -1019,68 +1019,8 @@
    "points": 0.0,
    "gameId": "401873119",
    "game": "KC @ CIN",
-   "clock": "2:24 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-15-15864",
-   "week": 14,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Geno Smith",
-   "slot": "QB",
-   "nfl": "NYJ",
-   "points": 0.0,
-   "gameId": "401873112",
-   "game": "DEN @ NYJ",
-   "clock": "5:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-2-4689936",
-   "week": 14,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Jake Bates",
-   "slot": "K",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873117",
-   "game": "TEN @ DET",
-   "clock": "3:58 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-2-4426388",
-   "week": 14,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Jameson Williams",
-   "slot": "WR",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873117",
-   "game": "TEN @ DET",
-   "clock": "3:58 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-9-4372016",
-   "week": 14,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Jaylen Waddle",
-   "slot": "WR",
-   "nfl": "DEN",
-   "points": 0.0,
-   "gameId": "401873112",
-   "game": "DEN @ NYJ",
-   "clock": "5:23 - 1st",
-   "quarter": 1
+   "clock": "12:21 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-1-4688813",
@@ -1094,8 +1034,8 @@
    "points": 0.0,
    "gameId": "401873119",
    "game": "KC @ CIN",
-   "clock": "2:24 - 1st",
-   "quarter": 1
+   "clock": "12:21 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-8-4568024",
@@ -1109,38 +1049,8 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "7:49 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-8-4038441",
-   "week": 14,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Justice Hill",
-   "slot": "FLEX",
-   "nfl": "BAL",
-   "points": 0.0,
-   "gameId": "401873116",
-   "game": "TB @ BAL",
-   "clock": "7:49 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-17-4685278",
-   "week": 14,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Luther Burden III",
-   "slot": "WR",
-   "nfl": "CHI",
-   "points": 0.0,
-   "gameId": "401873111",
-   "game": "CHI @ MIA",
-   "clock": "4:36 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-10-4432708",
@@ -1154,8 +1064,8 @@
    "points": 0.0,
    "gameId": "401873113",
    "game": "HOU @ WSH",
-   "clock": "1:07 - 1st",
-   "quarter": 1
+   "clock": "11:21 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-3-4723820",
@@ -1169,38 +1079,8 @@
    "points": 0.0,
    "gameId": "401873112",
    "game": "DEN @ NYJ",
-   "clock": "5:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-17-4430027",
-   "week": 14,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Sam LaPorta",
-   "slot": "TE",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873117",
-   "game": "TEN @ DET",
-   "clock": "3:58 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-14-2976212",
-   "week": 14,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Stefon Diggs",
-   "slot": "WR",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873113",
-   "game": "HOU @ WSH",
-   "clock": "1:07 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-8-4366031",
@@ -1214,9 +1094,9 @@
    "points": 0.0,
    "gameId": "401873113",
    "game": "HOU @ WSH",
-   "clock": "1:07 - 1st",
-   "quarter": 1
+   "clock": "11:21 - 2nd",
+   "quarter": 2
   }
  ],
- "updated": "2026-12-13T18:30:17Z"
+ "updated": "2026-12-13T18:45:17Z"
 }
