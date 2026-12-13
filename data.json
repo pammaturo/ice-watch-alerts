@@ -918,21 +918,6 @@
  ],
  "live": [
   {
-   "id": "14-1-3150744",
-   "week": 14,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "Chase McLaughlin",
-   "slot": "K",
-   "nfl": "TB",
-   "points": 0.0,
-   "gameId": "401873116",
-   "game": "TB @ BAL",
-   "clock": "15:00 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "14-1-4259545",
    "week": 14,
    "teamId": 1,
@@ -944,7 +929,7 @@
    "points": 0.0,
    "gameId": "401873111",
    "game": "CHI @ MIA",
-   "clock": "13:37 - 2nd",
+   "clock": "8:48 - 2nd",
    "quarter": 2
   },
   {
@@ -959,7 +944,7 @@
    "points": 0.0,
    "gameId": "401873115",
    "game": "NO @ CAR",
-   "clock": "14:18 - 2nd",
+   "clock": "10:09 - 2nd",
    "quarter": 2
   },
   {
@@ -974,7 +959,7 @@
    "points": 0.0,
    "gameId": "401873114",
    "game": "IND @ PHI",
-   "clock": "11:13 - 2nd",
+   "clock": "6:58 - 2nd",
    "quarter": 2
   },
   {
@@ -989,7 +974,7 @@
    "points": 0.0,
    "gameId": "401873110",
    "game": "ATL @ CLE",
-   "clock": "10:54 - 2nd",
+   "clock": "2:45 - 2nd",
    "quarter": 2
   },
   {
@@ -1004,22 +989,7 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "15:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-17-4832955",
-   "week": 14,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Emmett Johnson",
-   "slot": "FLEX",
-   "nfl": "KC",
-   "points": 0.0,
-   "gameId": "401873119",
-   "game": "KC @ CIN",
-   "clock": "12:21 - 2nd",
+   "clock": "9:47 - 2nd",
    "quarter": 2
   },
   {
@@ -1034,7 +1004,7 @@
    "points": 0.0,
    "gameId": "401873119",
    "game": "KC @ CIN",
-   "clock": "12:21 - 2nd",
+   "clock": "7:31 - 2nd",
    "quarter": 2
   },
   {
@@ -1049,7 +1019,7 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "15:00 - 2nd",
+   "clock": "9:47 - 2nd",
    "quarter": 2
   },
   {
@@ -1064,7 +1034,7 @@
    "points": 0.0,
    "gameId": "401873113",
    "game": "HOU @ WSH",
-   "clock": "11:21 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   },
   {
@@ -1079,24 +1049,9 @@
    "points": 0.0,
    "gameId": "401873112",
    "game": "DEN @ NYJ",
-   "clock": "15:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-8-4366031",
-   "week": 14,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Tank Dell",
-   "slot": "WR",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873113",
-   "game": "HOU @ WSH",
-   "clock": "11:21 - 2nd",
+   "clock": "10:06 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-13T18:45:17Z"
+ "updated": "2026-12-13T19:00:19Z"
 }
