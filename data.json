@@ -957,34 +957,19 @@
  ],
  "live": [
   {
-   "id": "14-4-16339",
+   "id": "14-14-4596334",
    "week": 14,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Brandon McManus",
-   "slot": "K",
-   "nfl": "LAR",
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Keaton Mitchell",
+   "slot": "RB",
+   "nfl": "LAC",
    "points": 0.0,
-   "gameId": "401873120",
-   "game": "LAR @ SF",
-   "clock": "12:47 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-7-4361741",
-   "week": 14,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Brock Purdy",
-   "slot": "QB",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873120",
-   "game": "LAR @ SF",
-   "clock": "12:47 - 1st",
-   "quarter": 1
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-3-2977187",
@@ -998,7 +983,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "12:26 - 1st",
+   "clock": "6:57 - 1st",
    "quarter": 1
   },
   {
@@ -1013,7 +998,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "12:26 - 1st",
+   "clock": "6:57 - 1st",
    "quarter": 1
   },
   {
@@ -1028,7 +1013,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "12:26 - 1st",
+   "clock": "6:57 - 1st",
    "quarter": 1
   },
   {
@@ -1043,7 +1028,7 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "12:47 - 1st",
+   "clock": "7:34 - 1st",
    "quarter": 1
   },
   {
@@ -1058,7 +1043,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "12:26 - 1st",
+   "clock": "6:57 - 1st",
    "quarter": 1
   },
   {
@@ -1073,22 +1058,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "12:26 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-14-4596334",
-   "week": 14,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Keaton Mitchell",
-   "slot": "RB",
-   "nfl": "LAC",
-   "points": 0.0,
-   "gameId": "401873118",
-   "game": "LAC @ LV",
-   "clock": "2:45 - 1st",
+   "clock": "6:57 - 1st",
    "quarter": 1
   },
   {
@@ -1103,22 +1073,7 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "12:47 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-17-4430737",
-   "week": 14,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Kyren Williams",
-   "slot": "RB",
-   "nfl": "LAR",
-   "points": 0.0,
-   "gameId": "401873120",
-   "game": "LAR @ SF",
-   "clock": "12:47 - 1st",
+   "clock": "7:34 - 1st",
    "quarter": 1
   },
   {
@@ -1133,22 +1088,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "12:26 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-16-12483",
-   "week": 14,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Matthew Stafford",
-   "slot": "QB",
-   "nfl": "LAR",
-   "points": 0.0,
-   "gameId": "401873120",
-   "game": "LAR @ SF",
-   "clock": "12:47 - 1st",
+   "clock": "6:57 - 1st",
    "quarter": 1
   },
   {
@@ -1163,9 +1103,9 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "12:47 - 1st",
+   "clock": "7:34 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-13T21:30:15Z"
+ "updated": "2026-12-13T21:45:14Z"
 }
