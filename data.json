@@ -968,7 +968,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "8:23 - 2nd",
+   "clock": "4:47 - 2nd",
    "quarter": 2
   },
   {
@@ -983,7 +983,22 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "8:23 - 2nd",
+   "clock": "4:47 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "14-8-5082424",
+   "week": 14,
+   "teamId": 8,
+   "team": "BJ's Ferguson",
+   "owner": "David Smeriglio",
+   "player": "Dominic Zvada",
+   "slot": "K",
+   "nfl": "NYG",
+   "points": 0.0,
+   "gameId": "401873121",
+   "game": "NYG @ SEA",
+   "clock": "4:47 - 2nd",
    "quarter": 2
   },
   {
@@ -998,7 +1013,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "8:23 - 2nd",
+   "clock": "4:47 - 2nd",
    "quarter": 2
   },
   {
@@ -1013,22 +1028,7 @@
    "points": 0.0,
    "gameId": "401873118",
    "game": "LAC @ LV",
-   "clock": "4:21 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-12-4710855",
-   "week": 14,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Konata Mumpfield",
-   "slot": "WR",
-   "nfl": "LAR",
-   "points": 0.0,
-   "gameId": "401873120",
-   "game": "LAR @ SF",
-   "clock": "7:04 - 2nd",
+   "clock": "0:12 - 2nd",
    "quarter": 2
   },
   {
@@ -1043,7 +1043,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "8:23 - 2nd",
+   "clock": "4:47 - 2nd",
    "quarter": 2
   },
   {
@@ -1058,9 +1058,9 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "7:04 - 2nd",
+   "clock": "3:16 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-13T22:15:14Z"
+ "updated": "2026-12-13T22:30:22Z"
 }
