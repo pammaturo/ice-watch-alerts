@@ -929,7 +929,7 @@
    "points": 0.0,
    "gameId": "401873111",
    "game": "CHI @ MIA",
-   "clock": "8:48 - 2nd",
+   "clock": "2:55 - 2nd",
    "quarter": 2
   },
   {
@@ -944,7 +944,7 @@
    "points": 0.0,
    "gameId": "401873115",
    "game": "NO @ CAR",
-   "clock": "10:09 - 2nd",
+   "clock": "7:38 - 2nd",
    "quarter": 2
   },
   {
@@ -959,37 +959,7 @@
    "points": 0.0,
    "gameId": "401873114",
    "game": "IND @ PHI",
-   "clock": "6:58 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-14-4426502",
-   "week": 14,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Drake London",
-   "slot": "FLEX",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873110",
-   "game": "ATL @ CLE",
-   "clock": "2:45 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-13-4567750",
-   "week": 14,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Emeka Egbuka",
-   "slot": "WR",
-   "nfl": "TB",
-   "points": 0.0,
-   "gameId": "401873116",
-   "game": "TB @ BAL",
-   "clock": "9:47 - 2nd",
+   "clock": "1:41 - 2nd",
    "quarter": 2
   },
   {
@@ -1004,7 +974,7 @@
    "points": 0.0,
    "gameId": "401873119",
    "game": "KC @ CIN",
-   "clock": "7:31 - 2nd",
+   "clock": "2:52 - 2nd",
    "quarter": 2
   },
   {
@@ -1019,21 +989,6 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "9:47 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-10-4432708",
-   "week": 14,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Marvin Harrison Jr.",
-   "slot": "WR",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873113",
-   "game": "HOU @ WSH",
    "clock": "2:00 - 2nd",
    "quarter": 2
   },
@@ -1049,9 +1004,9 @@
    "points": 0.0,
    "gameId": "401873112",
    "game": "DEN @ NYJ",
-   "clock": "10:06 - 2nd",
+   "clock": "3:48 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-13T19:00:19Z"
+ "updated": "2026-12-13T19:15:13Z"
 }
