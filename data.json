@@ -968,7 +968,7 @@
    "points": 0.0,
    "gameId": "401873118",
    "game": "LAC @ LV",
-   "clock": "15:00 - 2nd",
+   "clock": "9:48 - 2nd",
    "quarter": 2
   },
   {
@@ -983,7 +983,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "6:57 - 1st",
+   "clock": "0:15 - 1st",
    "quarter": 1
   },
   {
@@ -998,37 +998,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "6:57 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-8-5082424",
-   "week": 14,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Dominic Zvada",
-   "slot": "K",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873121",
-   "game": "NYG @ SEA",
-   "clock": "6:57 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-5-4034949",
-   "week": 14,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "Eddy Pineiro",
-   "slot": "K",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873120",
-   "game": "LAR @ SF",
-   "clock": "7:34 - 1st",
+   "clock": "0:15 - 1st",
    "quarter": 1
   },
   {
@@ -1043,22 +1013,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "6:57 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-13-4430878",
-   "week": 14,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Jaxon Smith-Njigba",
-   "slot": "WR",
-   "nfl": "SEA",
-   "points": 0.0,
-   "gameId": "401873121",
-   "game": "NYG @ SEA",
-   "clock": "6:57 - 1st",
+   "clock": "0:15 - 1st",
    "quarter": 1
   },
   {
@@ -1073,7 +1028,7 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "7:34 - 1st",
+   "clock": "0:02 - 1st",
    "quarter": 1
   },
   {
@@ -1088,7 +1043,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "6:57 - 1st",
+   "clock": "0:15 - 1st",
    "quarter": 1
   },
   {
@@ -1103,9 +1058,9 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "7:34 - 1st",
+   "clock": "0:02 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-13T21:45:14Z"
+ "updated": "2026-12-13T22:00:17Z"
 }
