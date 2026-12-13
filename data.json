@@ -957,21 +957,6 @@
  ],
  "live": [
   {
-   "id": "14-14-4596334",
-   "week": 14,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Keaton Mitchell",
-   "slot": "RB",
-   "nfl": "LAC",
-   "points": 0.0,
-   "gameId": "401873118",
-   "game": "LAC @ LV",
-   "clock": "11:10 - 4th",
-   "quarter": 4
-  },
-  {
    "id": "14-3-4040761",
    "week": 14,
    "teamId": 3,
@@ -983,8 +968,23 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "5:50 - 3rd",
-   "quarter": 3
+   "clock": "15:00 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "14-14-4596334",
+   "week": 14,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Keaton Mitchell",
+   "slot": "RB",
+   "nfl": "LAC",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "5:36 - 4th",
+   "quarter": 4
   },
   {
    "id": "14-2-4682648",
@@ -998,9 +998,9 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "5:50 - 3rd",
-   "quarter": 3
+   "clock": "15:00 - 4th",
+   "quarter": 4
   }
  ],
- "updated": "2026-12-13T23:30:15Z"
+ "updated": "2026-12-13T23:45:13Z"
 }
