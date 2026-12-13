@@ -957,21 +957,6 @@
  ],
  "live": [
   {
-   "id": "14-14-4596334",
-   "week": 14,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Keaton Mitchell",
-   "slot": "RB",
-   "nfl": "LAC",
-   "points": 0.0,
-   "gameId": "401873118",
-   "game": "LAC @ LV",
-   "clock": "9:48 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "14-3-2977187",
    "week": 14,
    "teamId": 3,
@@ -983,8 +968,8 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "0:15 - 1st",
-   "quarter": 1
+   "clock": "8:23 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-3-4040761",
@@ -998,8 +983,8 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "0:15 - 1st",
-   "quarter": 1
+   "clock": "8:23 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-10-4887558",
@@ -1013,8 +998,23 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "0:15 - 1st",
-   "quarter": 1
+   "clock": "8:23 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "14-14-4596334",
+   "week": 14,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Keaton Mitchell",
+   "slot": "RB",
+   "nfl": "LAC",
+   "points": 0.0,
+   "gameId": "401873118",
+   "game": "LAC @ LV",
+   "clock": "4:21 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-12-4710855",
@@ -1028,8 +1028,8 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "0:02 - 1st",
-   "quarter": 1
+   "clock": "7:04 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-2-4682648",
@@ -1043,8 +1043,8 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "0:15 - 1st",
-   "quarter": 1
+   "clock": "8:23 - 2nd",
+   "quarter": 2
   },
   {
    "id": "14-15-16737",
@@ -1058,9 +1058,9 @@
    "points": 0.0,
    "gameId": "401873120",
    "game": "LAR @ SF",
-   "clock": "0:02 - 1st",
-   "quarter": 1
+   "clock": "7:04 - 2nd",
+   "quarter": 2
   }
  ],
- "updated": "2026-12-13T22:00:17Z"
+ "updated": "2026-12-13T22:15:14Z"
 }
