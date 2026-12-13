@@ -918,21 +918,6 @@
  ],
  "live": [
   {
-   "id": "14-16-4241478",
-   "week": 14,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "DeVonta Smith",
-   "slot": "WR",
-   "nfl": "PHI",
-   "points": 0.0,
-   "gameId": "401873114",
-   "game": "IND @ PHI",
-   "clock": "15:00 - 4th",
-   "quarter": 4
-  },
-  {
    "id": "14-1-4259545",
    "week": 14,
    "teamId": 1,
@@ -944,8 +929,8 @@
    "points": 0.0,
    "gameId": "401873111",
    "game": "CHI @ MIA",
-   "clock": "8:04 - 3rd",
-   "quarter": 3
+   "clock": "15:00 - 4th",
+   "quarter": 4
   },
   {
    "id": "14-3-2576925",
@@ -959,8 +944,23 @@
    "points": 0.0,
    "gameId": "401873115",
    "game": "NO @ CAR",
-   "clock": "5:57 - 3rd",
-   "quarter": 3
+   "clock": "14:50 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "14-16-4241478",
+   "week": 14,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "DeVonta Smith",
+   "slot": "WR",
+   "nfl": "PHI",
+   "points": 0.0,
+   "gameId": "401873114",
+   "game": "IND @ PHI",
+   "clock": "7:32 - 4th",
+   "quarter": 4
   },
   {
    "id": "14-1-4688813",
@@ -974,8 +974,8 @@
    "points": 0.0,
    "gameId": "401873119",
    "game": "KC @ CIN",
-   "clock": "0:14 - 3rd",
-   "quarter": 3
+   "clock": "10:43 - 4th",
+   "quarter": 4
   },
   {
    "id": "14-8-4568024",
@@ -989,9 +989,9 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "1:46 - 3rd",
-   "quarter": 3
+   "clock": "13:59 - 4th",
+   "quarter": 4
   }
  ],
- "updated": "2026-12-13T20:15:13Z"
+ "updated": "2026-12-13T20:30:19Z"
 }
