@@ -929,7 +929,7 @@
    "points": 0.0,
    "gameId": "401873111",
    "game": "CHI @ MIA",
-   "clock": "2:55 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -944,7 +944,7 @@
    "points": 0.0,
    "gameId": "401873115",
    "game": "NO @ CAR",
-   "clock": "7:38 - 2nd",
+   "clock": "1:22 - 2nd",
    "quarter": 2
   },
   {
@@ -959,7 +959,7 @@
    "points": 0.0,
    "gameId": "401873114",
    "game": "IND @ PHI",
-   "clock": "1:41 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -974,7 +974,7 @@
    "points": 0.0,
    "gameId": "401873119",
    "game": "KC @ CIN",
-   "clock": "2:52 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -989,24 +989,9 @@
    "points": 0.0,
    "gameId": "401873116",
    "game": "TB @ BAL",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-3-4723820",
-   "week": 14,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Omar Cooper Jr.",
-   "slot": "FLEX",
-   "nfl": "NYJ",
-   "points": 0.0,
-   "gameId": "401873112",
-   "game": "DEN @ NYJ",
-   "clock": "3:48 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-12-13T19:15:13Z"
+ "updated": "2026-12-13T19:30:21Z"
 }
