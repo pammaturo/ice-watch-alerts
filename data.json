@@ -968,7 +968,7 @@
    "points": 0.0,
    "gameId": "401873118",
    "game": "LAC @ LV",
-   "clock": "15:00 - 3rd",
+   "clock": "8:03 - 3rd",
    "quarter": 3
   },
   {
@@ -983,22 +983,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "0:57 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-8-5082424",
-   "week": 14,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Dominic Zvada",
-   "slot": "K",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873121",
-   "game": "NYG @ SEA",
-   "clock": "0:57 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1013,7 +998,7 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "0:57 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1028,9 +1013,9 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "0:57 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-12-13T22:45:14Z"
+ "updated": "2026-12-13T23:00:24Z"
 }
