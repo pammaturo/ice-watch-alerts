@@ -968,8 +968,8 @@
    "points": 0.0,
    "gameId": "401873118",
    "game": "LAC @ LV",
-   "clock": "8:03 - 3rd",
-   "quarter": 3
+   "clock": "15:00 - 4th",
+   "quarter": 4
   },
   {
    "id": "14-3-4040761",
@@ -983,23 +983,8 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "Halftime",
-   "quarter": 2
-  },
-  {
-   "id": "14-10-4887558",
-   "week": 14,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Emanuel Wilson",
-   "slot": "FLEX",
-   "nfl": "SEA",
-   "points": 0.0,
-   "gameId": "401873121",
-   "game": "NYG @ SEA",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "10:00 - 3rd",
+   "quarter": 3
   },
   {
    "id": "14-2-4682648",
@@ -1013,9 +998,9 @@
    "points": 0.0,
    "gameId": "401873121",
    "game": "NYG @ SEA",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "10:00 - 3rd",
+   "quarter": 3
   }
  ],
- "updated": "2026-12-13T23:00:24Z"
+ "updated": "2026-12-13T23:15:13Z"
 }
