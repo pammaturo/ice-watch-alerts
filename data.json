@@ -981,6 +981,22 @@
    "status": "Inactive"
   }
  ],
- "live": [],
- "updated": "2026-12-14T03:00:19Z"
+ "live": [
+  {
+   "id": "14-13-3917232",
+   "week": 14,
+   "teamId": 13,
+   "team": "Kipps Bay Dumpers",
+   "owner": "Jack Engelhardt",
+   "player": "Tyler Bass",
+   "slot": "K",
+   "nfl": "BUF",
+   "points": 0.0,
+   "gameId": "401873122",
+   "game": "BUF @ GB",
+   "clock": "Halftime",
+   "quarter": 2
+  }
+ ],
+ "updated": "2026-12-14T03:15:13Z"
 }
