@@ -955,6 +955,19 @@
    "status": "Played"
   },
   {
+   "id": "14-2-4682648",
+   "week": 14,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Malachi Fields",
+   "slot": "FLEX",
+   "nfl": "NYG",
+   "points": 0.0,
+   "gameId": "401873121",
+   "status": "Played"
+  },
+  {
    "id": "14-3-2576925",
    "week": 14,
    "teamId": 3,
@@ -968,37 +981,6 @@
    "status": "Inactive"
   }
  ],
- "live": [
-  {
-   "id": "14-3-4040761",
-   "week": 14,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Devin Singletary",
-   "slot": "RB",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873121",
-   "game": "NYG @ SEA",
-   "clock": "8:16 - 4th",
-   "quarter": 4
-  },
-  {
-   "id": "14-2-4682648",
-   "week": 14,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Malachi Fields",
-   "slot": "FLEX",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873121",
-   "game": "NYG @ SEA",
-   "clock": "8:16 - 4th",
-   "quarter": 4
-  }
- ],
- "updated": "2026-12-14T00:15:13Z"
+ "live": [],
+ "updated": "2026-12-14T00:30:18Z"
 }
