@@ -981,22 +981,6 @@
    "status": "Inactive"
   }
  ],
- "live": [
-  {
-   "id": "14-13-3915416",
-   "week": 14,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "DJ Moore",
-   "slot": "FLEX",
-   "nfl": "BUF",
-   "points": 0.0,
-   "gameId": "401873122",
-   "game": "BUF @ GB",
-   "clock": "2:00 - 4th",
-   "quarter": 4
-  }
- ],
- "updated": "2026-12-14T04:30:17Z"
+ "live": [],
+ "updated": "2026-12-14T04:45:14Z"
 }
