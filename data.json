@@ -994,22 +994,7 @@
    "points": 0.0,
    "gameId": "401873122",
    "game": "BUF @ GB",
-   "clock": "13:17 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "14-10-4701936",
-   "week": 14,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Matthew Golden",
-   "slot": "WR",
-   "nfl": "GB",
-   "points": 0.0,
-   "gameId": "401873122",
-   "game": "BUF @ GB",
-   "clock": "13:17 - 2nd",
+   "clock": "7:13 - 2nd",
    "quarter": 2
   },
   {
@@ -1024,9 +1009,9 @@
    "points": 0.0,
    "gameId": "401873122",
    "game": "BUF @ GB",
-   "clock": "13:17 - 2nd",
+   "clock": "7:13 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-14T02:15:14Z"
+ "updated": "2026-12-14T02:30:18Z"
 }
