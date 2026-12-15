@@ -991,10 +991,10 @@
    "player": "Trevor Lawrence",
    "slot": "QB",
    "nfl": "JAX",
-   "points": -3.58,
+   "points": -3.2,
    "gameId": "401873123",
    "game": "PIT @ JAX",
-   "clock": "9:57 - 1st",
+   "clock": "3:37 - 1st",
    "quarter": 1
   },
   {
@@ -1009,39 +1009,9 @@
    "points": 0.0,
    "gameId": "401873123",
    "game": "PIT @ JAX",
-   "clock": "9:57 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-15-17372",
-   "week": 14,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Chris Boswell",
-   "slot": "K",
-   "nfl": "PIT",
-   "points": 0.0,
-   "gameId": "401873123",
-   "game": "PIT @ JAX",
-   "clock": "9:57 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "14-8-4361411",
-   "week": 14,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Pat Freiermuth",
-   "slot": "TE",
-   "nfl": "PIT",
-   "points": 0.0,
-   "gameId": "401873123",
-   "game": "PIT @ JAX",
-   "clock": "9:57 - 1st",
+   "clock": "3:37 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-15T01:30:19Z"
+ "updated": "2026-12-15T01:45:13Z"
 }
