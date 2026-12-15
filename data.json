@@ -981,6 +981,67 @@
    "status": "Inactive"
   }
  ],
- "live": [],
- "updated": "2026-12-14T04:45:14Z"
+ "live": [
+  {
+   "id": "14-12-4360310",
+   "week": 14,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Trevor Lawrence",
+   "slot": "QB",
+   "nfl": "JAX",
+   "points": -3.58,
+   "gameId": "401873123",
+   "game": "PIT @ JAX",
+   "clock": "9:57 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-14-4686361",
+   "week": 14,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Cam Little",
+   "slot": "K",
+   "nfl": "JAX",
+   "points": 0.0,
+   "gameId": "401873123",
+   "game": "PIT @ JAX",
+   "clock": "9:57 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-15-17372",
+   "week": 14,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Chris Boswell",
+   "slot": "K",
+   "nfl": "PIT",
+   "points": 0.0,
+   "gameId": "401873123",
+   "game": "PIT @ JAX",
+   "clock": "9:57 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "14-8-4361411",
+   "week": 14,
+   "teamId": 8,
+   "team": "BJ's Ferguson",
+   "owner": "David Smeriglio",
+   "player": "Pat Freiermuth",
+   "slot": "TE",
+   "nfl": "PIT",
+   "points": 0.0,
+   "gameId": "401873123",
+   "game": "PIT @ JAX",
+   "clock": "9:57 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-15T01:30:19Z"
 }
