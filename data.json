@@ -981,22 +981,6 @@
    "status": "Inactive"
   }
  ],
- "live": [
-  {
-   "id": "14-12-4360310",
-   "week": 14,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Trevor Lawrence",
-   "slot": "QB",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873123",
-   "game": "PIT @ JAX",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  }
- ],
- "updated": "2026-12-15T02:30:25Z"
+ "live": [],
+ "updated": "2026-12-15T02:45:12Z"
 }
