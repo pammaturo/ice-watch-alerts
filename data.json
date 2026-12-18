@@ -1215,22 +1215,6 @@
    "status": "Empty slot"
   }
  ],
- "live": [
-  {
-   "id": "15-15-4612826",
-   "week": 15,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Ladd McConkey",
-   "slot": "WR",
-   "nfl": "LAC",
-   "points": 0.0,
-   "gameId": "401873124",
-   "game": "SF @ LAC",
-   "clock": "14:55 - 3rd",
-   "quarter": 3
-  }
- ],
- "updated": "2026-12-18T03:00:22Z"
+ "live": [],
+ "updated": "2026-12-18T03:15:16Z"
 }
