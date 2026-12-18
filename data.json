@@ -1215,6 +1215,82 @@
    "status": "Empty slot"
   }
  ],
- "live": [],
- "updated": "2026-12-15T18:50:43Z"
+ "live": [
+  {
+   "id": "15-12-4362081",
+   "week": 15,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Cameron Dicker",
+   "slot": "K",
+   "nfl": "LAC",
+   "points": 0.0,
+   "gameId": "401873124",
+   "game": "SF @ LAC",
+   "clock": "10:36 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-13-3126486",
+   "week": 15,
+   "teamId": 13,
+   "team": "Kipps Bay Dumpers",
+   "owner": "Jack Engelhardt",
+   "player": "Deebo Samuel Sr.",
+   "slot": "WR",
+   "nfl": "SF",
+   "points": 0.0,
+   "gameId": "401873124",
+   "game": "SF @ LAC",
+   "clock": "10:36 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-5-3040151",
+   "week": 15,
+   "teamId": 5,
+   "team": "Irvin's in Paris",
+   "owner": "Danny Scott",
+   "player": "George Kittle",
+   "slot": "TE",
+   "nfl": "SF",
+   "points": 0.0,
+   "gameId": "401873124",
+   "game": "SF @ LAC",
+   "clock": "10:36 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-9-15818",
+   "week": 15,
+   "teamId": 9,
+   "team": "Fenway Food Smugglers",
+   "owner": "John O'Friel",
+   "player": "Keenan Allen",
+   "slot": "WR",
+   "nfl": "SF",
+   "points": 0.0,
+   "gameId": "401873124",
+   "game": "SF @ LAC",
+   "clock": "10:36 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-15-4612826",
+   "week": 15,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Ladd McConkey",
+   "slot": "WR",
+   "nfl": "LAC",
+   "points": 0.0,
+   "gameId": "401873124",
+   "game": "SF @ LAC",
+   "clock": "10:36 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-18T01:30:13Z"
 }
