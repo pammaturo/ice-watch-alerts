@@ -1217,36 +1217,6 @@
  ],
  "live": [
   {
-   "id": "15-10-5220680",
-   "week": 15,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Ted Hurst III",
-   "slot": "WR",
-   "nfl": "TB",
-   "points": -0.3,
-   "gameId": "401873134",
-   "game": "NO @ TB",
-   "clock": "4:06 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-15-4431459",
-   "week": 15,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Tyler Warren",
-   "slot": "TE",
-   "nfl": "IND",
-   "points": -0.3,
-   "gameId": "401873131",
-   "game": "IND @ TEN",
-   "clock": "7:11 - 1st",
-   "quarter": 1
-  },
-  {
    "id": "15-12-4596448",
    "week": 15,
    "teamId": 12,
@@ -1258,8 +1228,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "4:06 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-14-4243331",
@@ -1273,8 +1243,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "4:06 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-1-3150744",
@@ -1288,8 +1258,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "4:06 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-7-4360635",
@@ -1303,23 +1273,8 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "2:24 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-3-4047650",
-   "week": 15,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "DK Metcalf",
-   "slot": "FLEX",
-   "nfl": "PIT",
-   "points": 0.0,
-   "gameId": "401873128",
-   "game": "BAL @ PIT",
-   "clock": "7:10 - 1st",
-   "quarter": 1
+   "clock": "11:59 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-9-4569559",
@@ -1333,8 +1288,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "4:06 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-14-4426502",
@@ -1348,8 +1303,8 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "2:24 - 1st",
-   "quarter": 1
+   "clock": "11:59 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-10-5081335",
@@ -1363,8 +1318,8 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "2:24 - 1st",
-   "quarter": 1
+   "clock": "11:59 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-16-4361050",
@@ -1378,8 +1333,8 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "3:02 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-8-3916433",
@@ -1393,38 +1348,8 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "4:15 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-10-4242335",
-   "week": 15,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Jonathan Taylor",
-   "slot": "RB",
-   "nfl": "IND",
-   "points": 0.0,
-   "gameId": "401873131",
-   "game": "IND @ TEN",
-   "clock": "7:11 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-8-4568024",
-   "week": 15,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Josh Williams",
-   "slot": "RB",
-   "nfl": "TB",
-   "points": 0.0,
-   "gameId": "401873134",
-   "game": "NO @ TB",
-   "clock": "4:06 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-11-3929645",
@@ -1438,8 +1363,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "4:06 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-4-4870653",
@@ -1453,8 +1378,8 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "3:02 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-11-2971573",
@@ -1468,8 +1393,8 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "4:15 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-2-4682648",
@@ -1483,8 +1408,8 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "3:02 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-5-4595348",
@@ -1498,23 +1423,8 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "3:02 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-10-4701936",
-   "week": 15,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Matthew Golden",
-   "slot": "WR",
-   "nfl": "GB",
-   "points": 0.0,
-   "gameId": "401873133",
-   "game": "MIA @ GB",
-   "clock": "3:31 - 1st",
-   "quarter": 1
+   "clock": "13:34 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-2-3116164",
@@ -1528,8 +1438,8 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "5:28 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-1-4258173",
@@ -1543,8 +1453,8 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "4:15 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "15-11-4432620",
@@ -1558,22 +1468,52 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "4:15 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
-   "id": "15-8-4361411",
+   "id": "15-14-2976212",
    "week": 15,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Pat Freiermuth",
-   "slot": "TE",
-   "nfl": "PIT",
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Stefon Diggs",
+   "slot": "WR",
+   "nfl": "WSH",
    "points": 0.0,
-   "gameId": "401873128",
-   "game": "BAL @ PIT",
-   "clock": "7:10 - 1st",
+   "gameId": "401873127",
+   "game": "ATL @ WSH",
+   "clock": "11:59 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "15-12-4360310",
+   "week": 15,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Trevor Lawrence",
+   "slot": "QB",
+   "nfl": "JAX",
+   "points": 0.0,
+   "gameId": "401873132",
+   "game": "JAX @ HOU",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "15-15-4431459",
+   "week": 15,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Tyler Warren",
+   "slot": "TE",
+   "nfl": "IND",
+   "points": -0.3,
+   "gameId": "401873131",
+   "game": "IND @ TEN",
+   "clock": "1:54 - 1st",
    "quarter": 1
   },
   {
@@ -1588,54 +1528,9 @@
    "points": 0.0,
    "gameId": "401873131",
    "game": "IND @ TEN",
-   "clock": "7:11 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-14-2976212",
-   "week": 15,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Stefon Diggs",
-   "slot": "WR",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873127",
-   "game": "ATL @ WSH",
-   "clock": "2:24 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-12-4360310",
-   "week": 15,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Trevor Lawrence",
-   "slot": "QB",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "4:15 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-3-4360516",
-   "week": 15,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Tyrone Tracy Jr.",
-   "slot": "RB",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873130",
-   "game": "CLE @ NYG",
-   "clock": "3:02 - 1st",
+   "clock": "1:54 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-20T18:30:20Z"
+ "updated": "2026-12-20T18:45:19Z"
 }
