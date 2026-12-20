@@ -1295,51 +1295,6 @@
  ],
  "live": [
   {
-   "id": "15-4-16339",
-   "week": 15,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Brandon McManus",
-   "slot": "K",
-   "nfl": "LAR",
-   "points": 0.0,
-   "gameId": "401873136",
-   "game": "DAL @ LAR",
-   "clock": "13:51 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-12-4432665",
-   "week": 15,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Brock Bowers",
-   "slot": "TE",
-   "nfl": "LV",
-   "points": 0.0,
-   "gameId": "401873137",
-   "game": "DEN @ LV",
-   "clock": "14:56 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-4-4569618",
-   "week": 15,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Garrett Wilson",
-   "slot": "FLEX",
-   "nfl": "NYJ",
-   "points": 0.0,
-   "gameId": "401873135",
-   "game": "NYJ @ ARI",
-   "clock": "10:01 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "15-9-4372016",
    "week": 15,
    "teamId": 9,
@@ -1351,24 +1306,9 @@
    "points": 0.0,
    "gameId": "401873137",
    "game": "DEN @ LV",
-   "clock": "14:56 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-10-4361307",
-   "week": 15,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Trey McBride",
-   "slot": "TE",
-   "nfl": "ARI",
-   "points": 0.0,
-   "gameId": "401873135",
-   "game": "NYJ @ ARI",
-   "clock": "10:01 - 2nd",
+   "clock": "4:42 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-20T22:00:20Z"
+ "updated": "2026-12-20T22:30:21Z"
 }
