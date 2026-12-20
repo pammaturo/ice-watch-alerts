@@ -1213,6 +1213,32 @@
    "points": 0.0,
    "gameId": "",
    "status": "Empty slot"
+  },
+  {
+   "id": "15-14-4426502",
+   "week": 15,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Drake London",
+   "slot": "FLEX",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873127",
+   "status": "Played"
+  },
+  {
+   "id": "15-2-3116164",
+   "week": 15,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Mike Gesicki",
+   "slot": "TE",
+   "nfl": "CIN",
+   "points": 0.0,
+   "gameId": "401873129",
+   "status": "Played"
   }
  ],
  "live": [
@@ -1228,7 +1254,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "3:05 - 4th",
+   "clock": "1:11 - 4th",
    "quarter": 4
   },
   {
@@ -1243,22 +1269,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "3:05 - 4th",
-   "quarter": 4
-  },
-  {
-   "id": "15-14-4426502",
-   "week": 15,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Drake London",
-   "slot": "FLEX",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873127",
-   "game": "ATL @ WSH",
-   "clock": "0:21 - 4th",
+   "clock": "1:11 - 4th",
    "quarter": 4
   },
   {
@@ -1273,22 +1284,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "5:04 - 4th",
-   "quarter": 4
-  },
-  {
-   "id": "15-2-3116164",
-   "week": 15,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Mike Gesicki",
-   "slot": "TE",
-   "nfl": "CIN",
-   "points": 0.0,
-   "gameId": "401873129",
-   "game": "CIN @ CAR",
-   "clock": "3:16 - 4th",
+   "clock": "0:18 - 4th",
    "quarter": 4
   },
   {
@@ -1303,9 +1299,114 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "5:04 - 4th",
+   "clock": "0:18 - 4th",
    "quarter": 4
+  },
+  {
+   "id": "15-15-15864",
+   "week": 15,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Geno Smith",
+   "slot": "QB",
+   "nfl": "NYJ",
+   "points": -2.0,
+   "gameId": "401873135",
+   "game": "NYJ @ ARI",
+   "clock": "11:29 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-15-4427728",
+   "week": 15,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Bam Knight",
+   "slot": "RB",
+   "nfl": "ARI",
+   "points": 0.0,
+   "gameId": "401873135",
+   "game": "NYJ @ ARI",
+   "clock": "11:29 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-5-4685247",
+   "week": 15,
+   "teamId": 5,
+   "team": "Irvin's in Paris",
+   "owner": "Danny Scott",
+   "player": "Braelon Allen",
+   "slot": "FLEX",
+   "nfl": "NYJ",
+   "points": 0.0,
+   "gameId": "401873135",
+   "game": "NYJ @ ARI",
+   "clock": "11:29 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-4-4569618",
+   "week": 15,
+   "teamId": 4,
+   "team": "Funnel Guy",
+   "owner": "Ryan Gregware",
+   "player": "Garrett Wilson",
+   "slot": "FLEX",
+   "nfl": "NYJ",
+   "points": 0.0,
+   "gameId": "401873135",
+   "game": "NYJ @ ARI",
+   "clock": "11:29 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-3-3124679",
+   "week": 15,
+   "teamId": 3,
+   "team": "The Ball $acks",
+   "owner": "Patrick Ammaturo",
+   "player": "Jason Sanders",
+   "slot": "K",
+   "nfl": "NYJ",
+   "points": 0.0,
+   "gameId": "401873135",
+   "game": "NYJ @ ARI",
+   "clock": "11:29 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-3-4808766",
+   "week": 15,
+   "teamId": 3,
+   "team": "The Ball $acks",
+   "owner": "Patrick Ammaturo",
+   "player": "Mason Taylor",
+   "slot": "TE",
+   "nfl": "NYJ",
+   "points": 0.0,
+   "gameId": "401873135",
+   "game": "NYJ @ ARI",
+   "clock": "11:29 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-10-4361307",
+   "week": 15,
+   "teamId": 10,
+   "team": "Arizona Diamondbacks",
+   "owner": "Daniel Kelly",
+   "player": "Trey McBride",
+   "slot": "TE",
+   "nfl": "ARI",
+   "points": 0.0,
+   "gameId": "401873135",
+   "game": "NYJ @ ARI",
+   "clock": "11:29 - 1st",
+   "quarter": 1
   }
  ],
- "updated": "2026-12-20T21:00:21Z"
+ "updated": "2026-12-20T21:15:16Z"
 }
