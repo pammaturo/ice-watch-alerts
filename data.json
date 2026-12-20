@@ -1225,10 +1225,10 @@
    "player": "C.J. Stroud",
    "slot": "QB",
    "nfl": "HOU",
-   "points": -0.36,
+   "points": -2.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "8:28 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   },
   {
@@ -1243,7 +1243,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "0:36 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1258,7 +1258,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "0:47 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1273,7 +1273,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "0:36 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1288,22 +1288,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "0:47 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-16-4361050",
-   "week": 15,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Isaiah Likely",
-   "slot": "TE",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873130",
-   "game": "CLE @ NYG",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1318,7 +1303,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "8:28 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   },
   {
@@ -1333,36 +1318,6 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "8:28 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-2-4682648",
-   "week": 15,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Malachi Fields",
-   "slot": "FLEX",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873130",
-   "game": "CLE @ NYG",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-5-4595348",
-   "week": 15,
-   "teamId": 5,
-   "team": "Irvin's in Paris",
-   "owner": "Danny Scott",
-   "player": "Malik Nabers",
-   "slot": "WR",
-   "nfl": "NYG",
-   "points": 0.0,
-   "gameId": "401873130",
-   "game": "CLE @ NYG",
    "clock": "2:00 - 2nd",
    "quarter": 2
   },
@@ -1378,7 +1333,7 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "4:40 - 2nd",
+   "clock": "1:00 - 2nd",
    "quarter": 2
   },
   {
@@ -1393,7 +1348,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "8:28 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   },
   {
@@ -1408,7 +1363,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "8:28 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   },
   {
@@ -1423,7 +1378,7 @@
    "points": 0.0,
    "gameId": "401873131",
    "game": "IND @ TEN",
-   "clock": "6:55 - 2nd",
+   "clock": "1:11 - 2nd",
    "quarter": 2
   },
   {
@@ -1438,9 +1393,9 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "8:28 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-20T19:15:14Z"
+ "updated": "2026-12-20T19:30:37Z"
 }
