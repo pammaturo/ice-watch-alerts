@@ -1217,6 +1217,21 @@
  ],
  "live": [
   {
+   "id": "15-2-4432577",
+   "week": 15,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "C.J. Stroud",
+   "slot": "QB",
+   "nfl": "HOU",
+   "points": -0.56,
+   "gameId": "401873132",
+   "game": "JAX @ HOU",
+   "clock": "13:38 - 3rd",
+   "quarter": 3
+  },
+  {
    "id": "15-12-4596448",
    "week": 15,
    "teamId": 12,
@@ -1228,7 +1243,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "12:14 - 3rd",
+   "clock": "6:58 - 3rd",
    "quarter": 3
   },
   {
@@ -1243,7 +1258,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "9:43 - 3rd",
+   "clock": "4:25 - 3rd",
    "quarter": 3
   },
   {
@@ -1258,7 +1273,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "12:14 - 3rd",
+   "clock": "6:58 - 3rd",
    "quarter": 3
   },
   {
@@ -1273,23 +1288,8 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "9:43 - 3rd",
+   "clock": "4:25 - 3rd",
    "quarter": 3
-  },
-  {
-   "id": "15-2-4432577",
-   "week": 15,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "C.J. Stroud",
-   "slot": "QB",
-   "nfl": "HOU",
-   "points": -0.56,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "Halftime",
-   "quarter": 2
   },
   {
    "id": "15-8-3916433",
@@ -1303,8 +1303,8 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "13:38 - 3rd",
+   "quarter": 3
   },
   {
    "id": "15-2-3116164",
@@ -1318,8 +1318,8 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "13:45 - 3rd",
+   "quarter": 3
   },
   {
    "id": "15-11-4432620",
@@ -1333,8 +1333,8 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "13:38 - 3rd",
+   "quarter": 3
   },
   {
    "id": "15-12-4360310",
@@ -1348,9 +1348,9 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "13:38 - 3rd",
+   "quarter": 3
   }
  ],
- "updated": "2026-12-20T19:45:18Z"
+ "updated": "2026-12-20T20:00:39Z"
 }
