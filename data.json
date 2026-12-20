@@ -1293,22 +1293,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "15-9-4372016",
-   "week": 15,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Jaylen Waddle",
-   "slot": "WR",
-   "nfl": "DEN",
-   "points": 0.0,
-   "gameId": "401873137",
-   "game": "DEN @ LV",
-   "clock": "9:50 - 3rd",
-   "quarter": 3
-  }
- ],
- "updated": "2026-12-20T23:15:27Z"
+ "live": [],
+ "updated": "2026-12-20T23:30:16Z"
 }
