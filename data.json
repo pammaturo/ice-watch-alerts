@@ -1217,21 +1217,6 @@
  ],
  "live": [
   {
-   "id": "15-2-4432577",
-   "week": 15,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "C.J. Stroud",
-   "slot": "QB",
-   "nfl": "HOU",
-   "points": -2.0,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "15-12-4596448",
    "week": 15,
    "teamId": 12,
@@ -1243,8 +1228,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "12:14 - 3rd",
+   "quarter": 3
   },
   {
    "id": "15-7-4360635",
@@ -1258,8 +1243,8 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "9:43 - 3rd",
+   "quarter": 3
   },
   {
    "id": "15-9-4569559",
@@ -1273,8 +1258,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "12:14 - 3rd",
+   "quarter": 3
   },
   {
    "id": "15-14-4426502",
@@ -1288,6 +1273,21 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
+   "clock": "9:43 - 3rd",
+   "quarter": 3
+  },
+  {
+   "id": "15-2-4432577",
+   "week": 15,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "C.J. Stroud",
+   "slot": "QB",
+   "nfl": "HOU",
+   "points": -0.56,
+   "gameId": "401873132",
+   "game": "JAX @ HOU",
    "clock": "Halftime",
    "quarter": 2
   },
@@ -1303,22 +1303,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-11-2971573",
-   "week": 15,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Ka'imi Fairbairn",
-   "slot": "K",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1333,22 +1318,7 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "1:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-1-4258173",
-   "week": 15,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "Nico Collins",
-   "slot": "WR",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1363,22 +1333,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "15-17-4571557",
-   "week": 15,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Spencer Shrader",
-   "slot": "K",
-   "nfl": "IND",
-   "points": 0.0,
-   "gameId": "401873131",
-   "game": "IND @ TEN",
-   "clock": "1:11 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1393,9 +1348,9 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-12-20T19:30:37Z"
+ "updated": "2026-12-20T19:45:18Z"
 }
