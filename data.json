@@ -1217,21 +1217,6 @@
  ],
  "live": [
   {
-   "id": "15-14-4426502",
-   "week": 15,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Drake London",
-   "slot": "FLEX",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873127",
-   "game": "ATL @ WSH",
-   "clock": "8:44 - 4th",
-   "quarter": 4
-  },
-  {
    "id": "15-12-4596448",
    "week": 15,
    "teamId": 12,
@@ -1243,8 +1228,8 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "0:06 - 3rd",
-   "quarter": 3
+   "clock": "11:49 - 4th",
+   "quarter": 4
   },
   {
    "id": "15-9-4569559",
@@ -1258,8 +1243,23 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "0:06 - 3rd",
-   "quarter": 3
+   "clock": "11:49 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "15-14-4426502",
+   "week": 15,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Drake London",
+   "slot": "FLEX",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873127",
+   "game": "ATL @ WSH",
+   "clock": "2:32 - 4th",
+   "quarter": 4
   },
   {
    "id": "15-8-3916433",
@@ -1273,8 +1273,8 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "1:13 - 3rd",
-   "quarter": 3
+   "clock": "12:10 - 4th",
+   "quarter": 4
   },
   {
    "id": "15-2-3116164",
@@ -1288,8 +1288,8 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "0:35 - 3rd",
-   "quarter": 3
+   "clock": "10:39 - 4th",
+   "quarter": 4
   },
   {
    "id": "15-12-4360310",
@@ -1303,9 +1303,9 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "1:13 - 3rd",
-   "quarter": 3
+   "clock": "12:10 - 4th",
+   "quarter": 4
   }
  ],
- "updated": "2026-12-20T20:30:20Z"
+ "updated": "2026-12-20T20:43:17Z"
 }
