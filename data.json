@@ -1217,21 +1217,6 @@
  ],
  "live": [
   {
-   "id": "15-7-4360635",
-   "week": 15,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Chig Okonkwo",
-   "slot": "TE",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873127",
-   "game": "ATL @ WSH",
-   "clock": "15:00 - 4th",
-   "quarter": 4
-  },
-  {
    "id": "15-14-4426502",
    "week": 15,
    "teamId": 14,
@@ -1243,7 +1228,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "15:00 - 4th",
+   "clock": "8:44 - 4th",
    "quarter": 4
   },
   {
@@ -1258,7 +1243,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "2:10 - 3rd",
+   "clock": "0:06 - 3rd",
    "quarter": 3
   },
   {
@@ -1273,7 +1258,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "2:10 - 3rd",
+   "clock": "0:06 - 3rd",
    "quarter": 3
   },
   {
@@ -1288,7 +1273,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "6:05 - 3rd",
+   "clock": "1:13 - 3rd",
    "quarter": 3
   },
   {
@@ -1303,7 +1288,7 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "5:54 - 3rd",
+   "clock": "0:35 - 3rd",
    "quarter": 3
   },
   {
@@ -1318,9 +1303,9 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "6:05 - 3rd",
+   "clock": "1:13 - 3rd",
    "quarter": 3
   }
  ],
- "updated": "2026-12-20T20:15:19Z"
+ "updated": "2026-12-20T20:30:20Z"
 }
