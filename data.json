@@ -1217,19 +1217,34 @@
  ],
  "live": [
   {
-   "id": "15-2-4432577",
+   "id": "15-7-4360635",
    "week": 15,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "C.J. Stroud",
-   "slot": "QB",
-   "nfl": "HOU",
-   "points": -0.56,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "13:38 - 3rd",
-   "quarter": 3
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Chig Okonkwo",
+   "slot": "TE",
+   "nfl": "WSH",
+   "points": 0.0,
+   "gameId": "401873127",
+   "game": "ATL @ WSH",
+   "clock": "15:00 - 4th",
+   "quarter": 4
+  },
+  {
+   "id": "15-14-4426502",
+   "week": 15,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Drake London",
+   "slot": "FLEX",
+   "nfl": "ATL",
+   "points": 0.0,
+   "gameId": "401873127",
+   "game": "ATL @ WSH",
+   "clock": "15:00 - 4th",
+   "quarter": 4
   },
   {
    "id": "15-12-4596448",
@@ -1243,22 +1258,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "6:58 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "15-7-4360635",
-   "week": 15,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Chig Okonkwo",
-   "slot": "TE",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873127",
-   "game": "ATL @ WSH",
-   "clock": "4:25 - 3rd",
+   "clock": "2:10 - 3rd",
    "quarter": 3
   },
   {
@@ -1273,22 +1273,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "6:58 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "15-14-4426502",
-   "week": 15,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Drake London",
-   "slot": "FLEX",
-   "nfl": "ATL",
-   "points": 0.0,
-   "gameId": "401873127",
-   "game": "ATL @ WSH",
-   "clock": "4:25 - 3rd",
+   "clock": "2:10 - 3rd",
    "quarter": 3
   },
   {
@@ -1303,7 +1288,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "13:38 - 3rd",
+   "clock": "6:05 - 3rd",
    "quarter": 3
   },
   {
@@ -1318,22 +1303,7 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "13:45 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "15-11-4432620",
-   "week": 15,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Parker Washington",
-   "slot": "WR",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "13:38 - 3rd",
+   "clock": "5:54 - 3rd",
    "quarter": 3
   },
   {
@@ -1348,9 +1318,9 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "13:38 - 3rd",
+   "clock": "6:05 - 3rd",
    "quarter": 3
   }
  ],
- "updated": "2026-12-20T20:00:39Z"
+ "updated": "2026-12-20T20:15:19Z"
 }
