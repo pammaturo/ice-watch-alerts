@@ -1215,52 +1215,6 @@
    "status": "Empty slot"
   }
  ],
- "live": [
-  {
-   "id": "15-13-3915416",
-   "week": 15,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "DJ Moore",
-   "slot": "FLEX",
-   "nfl": "BUF",
-   "points": 0.0,
-   "gameId": "401873126",
-   "game": "CHI @ BUF",
-   "clock": "8:01 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-3-4373678",
-   "week": 15,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Khalil Shakir",
-   "slot": "WR",
-   "nfl": "BUF",
-   "points": 0.0,
-   "gameId": "401873126",
-   "game": "CHI @ BUF",
-   "clock": "8:01 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-13-3917232",
-   "week": 15,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Tyler Bass",
-   "slot": "K",
-   "nfl": "BUF",
-   "points": 0.0,
-   "gameId": "401873126",
-   "game": "CHI @ BUF",
-   "clock": "8:01 - 1st",
-   "quarter": 1
-  }
- ],
- "updated": "2026-12-20T01:41:41Z"
+ "live": [],
+ "updated": "2026-12-20T03:30:31Z"
 }
