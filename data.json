@@ -1228,7 +1228,22 @@
    "points": -0.3,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "10:09 - 1st",
+   "clock": "4:06 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-15-4431459",
+   "week": 15,
+   "teamId": 15,
+   "team": "Droopy Nuts",
+   "owner": "Sam Davis",
+   "player": "Tyler Warren",
+   "slot": "TE",
+   "nfl": "IND",
+   "points": -0.3,
+   "gameId": "401873131",
+   "game": "IND @ TEN",
+   "clock": "7:11 - 1st",
    "quarter": 1
   },
   {
@@ -1243,7 +1258,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "10:09 - 1st",
+   "clock": "4:06 - 1st",
    "quarter": 1
   },
   {
@@ -1258,22 +1273,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "10:09 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-14-4686361",
-   "week": 15,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Cam Little",
-   "slot": "K",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873132",
-   "game": "JAX @ HOU",
-   "clock": "11:00 - 1st",
+   "clock": "4:06 - 1st",
    "quarter": 1
   },
   {
@@ -1288,7 +1288,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "10:09 - 1st",
+   "clock": "4:06 - 1st",
    "quarter": 1
   },
   {
@@ -1303,22 +1303,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "10:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-11-4361370",
-   "week": 15,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Chris Olave",
-   "slot": "FLEX",
-   "nfl": "NO",
-   "points": 0.0,
-   "gameId": "401873134",
-   "game": "NO @ TB",
-   "clock": "10:09 - 1st",
+   "clock": "2:24 - 1st",
    "quarter": 1
   },
   {
@@ -1333,22 +1318,7 @@
    "points": 0.0,
    "gameId": "401873128",
    "game": "BAL @ PIT",
-   "clock": "12:16 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-7-3043078",
-   "week": 15,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Derrick Henry",
-   "slot": "RB",
-   "nfl": "BAL",
-   "points": 0.0,
-   "gameId": "401873128",
-   "game": "BAL @ PIT",
-   "clock": "12:16 - 1st",
+   "clock": "7:10 - 1st",
    "quarter": 1
   },
   {
@@ -1363,7 +1333,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "10:09 - 1st",
+   "clock": "4:06 - 1st",
    "quarter": 1
   },
   {
@@ -1378,7 +1348,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "10:23 - 1st",
+   "clock": "2:24 - 1st",
    "quarter": 1
   },
   {
@@ -1393,37 +1363,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "10:23 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-15-4360234",
-   "week": 15,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Evan McPherson",
-   "slot": "K",
-   "nfl": "CIN",
-   "points": 0.0,
-   "gameId": "401873129",
-   "game": "CIN @ CAR",
-   "clock": "10:32 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-4-4367209",
-   "week": 15,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Greg Dulcich",
-   "slot": "TE",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873133",
-   "game": "MIA @ GB",
-   "clock": "8:35 - 1st",
+   "clock": "2:24 - 1st",
    "quarter": 1
   },
   {
@@ -1438,22 +1378,7 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "9:36 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-11-4575131",
-   "week": 15,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Jacory Croskey-Merritt",
-   "slot": "RB",
-   "nfl": "WSH",
-   "points": 0.0,
-   "gameId": "401873127",
-   "game": "ATL @ WSH",
-   "clock": "10:23 - 1st",
+   "clock": "3:02 - 1st",
    "quarter": 1
   },
   {
@@ -1468,22 +1393,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "11:00 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-17-4569987",
-   "week": 15,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Jaylen Warren",
-   "slot": "RB",
-   "nfl": "PIT",
-   "points": 0.0,
-   "gameId": "401873128",
-   "game": "BAL @ PIT",
-   "clock": "12:16 - 1st",
+   "clock": "4:15 - 1st",
    "quarter": 1
   },
   {
@@ -1498,7 +1408,7 @@
    "points": 0.0,
    "gameId": "401873131",
    "game": "IND @ TEN",
-   "clock": "10:17 - 1st",
+   "clock": "7:11 - 1st",
    "quarter": 1
   },
   {
@@ -1513,22 +1423,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "10:09 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-8-4038441",
-   "week": 15,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Justice Hill",
-   "slot": "FLEX",
-   "nfl": "BAL",
-   "points": 0.0,
-   "gameId": "401873128",
-   "game": "BAL @ PIT",
-   "clock": "12:16 - 1st",
+   "clock": "4:06 - 1st",
    "quarter": 1
   },
   {
@@ -1543,7 +1438,7 @@
    "points": 0.0,
    "gameId": "401873134",
    "game": "NO @ TB",
-   "clock": "10:09 - 1st",
+   "clock": "4:06 - 1st",
    "quarter": 1
   },
   {
@@ -1558,7 +1453,7 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "9:36 - 1st",
+   "clock": "3:02 - 1st",
    "quarter": 1
   },
   {
@@ -1573,7 +1468,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "11:00 - 1st",
+   "clock": "4:15 - 1st",
    "quarter": 1
   },
   {
@@ -1588,7 +1483,7 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "9:36 - 1st",
+   "clock": "3:02 - 1st",
    "quarter": 1
   },
   {
@@ -1603,7 +1498,7 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "9:36 - 1st",
+   "clock": "3:02 - 1st",
    "quarter": 1
   },
   {
@@ -1618,7 +1513,7 @@
    "points": 0.0,
    "gameId": "401873133",
    "game": "MIA @ GB",
-   "clock": "8:35 - 1st",
+   "clock": "3:31 - 1st",
    "quarter": 1
   },
   {
@@ -1633,7 +1528,7 @@
    "points": 0.0,
    "gameId": "401873129",
    "game": "CIN @ CAR",
-   "clock": "10:32 - 1st",
+   "clock": "5:28 - 1st",
    "quarter": 1
   },
   {
@@ -1648,7 +1543,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "11:00 - 1st",
+   "clock": "4:15 - 1st",
    "quarter": 1
   },
   {
@@ -1663,7 +1558,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "11:00 - 1st",
+   "clock": "4:15 - 1st",
    "quarter": 1
   },
   {
@@ -1678,22 +1573,7 @@
    "points": 0.0,
    "gameId": "401873128",
    "game": "BAL @ PIT",
-   "clock": "12:16 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-13-4601080",
-   "week": 15,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Raheim Sanders",
-   "slot": "RB",
-   "nfl": "CLE",
-   "points": 0.0,
-   "gameId": "401873130",
-   "game": "CLE @ NYG",
-   "clock": "9:36 - 1st",
+   "clock": "7:10 - 1st",
    "quarter": 1
   },
   {
@@ -1708,7 +1588,7 @@
    "points": 0.0,
    "gameId": "401873131",
    "game": "IND @ TEN",
-   "clock": "10:17 - 1st",
+   "clock": "7:11 - 1st",
    "quarter": 1
   },
   {
@@ -1723,7 +1603,7 @@
    "points": 0.0,
    "gameId": "401873127",
    "game": "ATL @ WSH",
-   "clock": "10:23 - 1st",
+   "clock": "2:24 - 1st",
    "quarter": 1
   },
   {
@@ -1738,22 +1618,7 @@
    "points": 0.0,
    "gameId": "401873132",
    "game": "JAX @ HOU",
-   "clock": "11:00 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-15-4431459",
-   "week": 15,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Tyler Warren",
-   "slot": "TE",
-   "nfl": "IND",
-   "points": 0.0,
-   "gameId": "401873131",
-   "game": "IND @ TEN",
-   "clock": "10:17 - 1st",
+   "clock": "4:15 - 1st",
    "quarter": 1
   },
   {
@@ -1768,9 +1633,9 @@
    "points": 0.0,
    "gameId": "401873130",
    "game": "CLE @ NYG",
-   "clock": "9:36 - 1st",
+   "clock": "3:02 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-20T18:15:17Z"
+ "updated": "2026-12-20T18:30:20Z"
 }
