@@ -1293,22 +1293,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "15-1-4036133",
-   "week": 15,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "T.J. Hockenson",
-   "slot": "TE",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873138",
-   "game": "DET @ MIN",
-   "clock": "3:07 - 2nd",
-   "quarter": 2
-  }
- ],
- "updated": "2026-12-21T02:30:21Z"
+ "live": [],
+ "updated": "2026-12-21T02:45:15Z"
 }
