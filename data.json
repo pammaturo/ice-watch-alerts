@@ -1295,51 +1295,6 @@
  ],
  "live": [
   {
-   "id": "15-13-3042519",
-   "week": 15,
-   "teamId": 13,
-   "team": "Kipps Bay Dumpers",
-   "owner": "Jack Engelhardt",
-   "player": "Aaron Jones Sr.",
-   "slot": "RB",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873138",
-   "game": "DET @ MIN",
-   "clock": "9:18 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-2-4689936",
-   "week": 15,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Jake Bates",
-   "slot": "K",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873138",
-   "game": "DET @ MIN",
-   "clock": "9:18 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-11-4262921",
-   "week": 15,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Justin Jefferson",
-   "slot": "WR",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873138",
-   "game": "DET @ MIN",
-   "clock": "9:18 - 1st",
-   "quarter": 1
-  },
-  {
    "id": "15-1-4036133",
    "week": 15,
    "teamId": 1,
@@ -1351,24 +1306,9 @@
    "points": 0.0,
    "gameId": "401873138",
    "game": "DET @ MIN",
-   "clock": "9:18 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "15-16-4567104",
-   "week": 15,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Will Reichard",
-   "slot": "K",
-   "nfl": "MIN",
-   "points": 0.0,
-   "gameId": "401873138",
-   "game": "DET @ MIN",
-   "clock": "9:18 - 1st",
+   "clock": "3:27 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-21T01:30:21Z"
+ "updated": "2026-12-21T01:45:31Z"
 }
