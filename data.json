@@ -1293,22 +1293,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "15-14-4698253",
-   "week": 15,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Lan Larison",
-   "slot": "RB",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873139",
-   "game": "NE @ KC",
-   "clock": "0:17 - 3rd",
-   "quarter": 3
-  }
- ],
- "updated": "2026-12-22T03:30:34Z"
+ "live": [],
+ "updated": "2026-12-22T03:45:16Z"
 }
