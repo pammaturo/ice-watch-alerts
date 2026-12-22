@@ -1293,6 +1293,82 @@
    "status": "Played"
   }
  ],
- "live": [],
- "updated": "2026-12-21T02:45:15Z"
+ "live": [
+  {
+   "id": "15-1-4688813",
+   "week": 15,
+   "teamId": 1,
+   "team": "May I Take Your Hat Sir",
+   "owner": "Adam Wernoch",
+   "player": "Josh Downs",
+   "slot": "WR",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873139",
+   "game": "NE @ KC",
+   "clock": "8:44 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-8-15683",
+   "week": 15,
+   "teamId": 8,
+   "team": "BJ's Ferguson",
+   "owner": "David Smeriglio",
+   "player": "Justin Tucker",
+   "slot": "K",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873139",
+   "game": "NE @ KC",
+   "clock": "8:44 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-14-4698253",
+   "week": 15,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Lan Larison",
+   "slot": "RB",
+   "nfl": "NE",
+   "points": 0.0,
+   "gameId": "401873139",
+   "game": "NE @ KC",
+   "clock": "8:44 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-7-2991662",
+   "week": 15,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Mack Hollins",
+   "slot": "WR",
+   "nfl": "NE",
+   "points": 0.0,
+   "gameId": "401873139",
+   "game": "NE @ KC",
+   "clock": "8:44 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "15-2-4428331",
+   "week": 15,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Rashee Rice",
+   "slot": "WR",
+   "nfl": "KC",
+   "points": 0.0,
+   "gameId": "401873139",
+   "game": "NE @ KC",
+   "clock": "8:44 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-22T01:30:22Z"
 }
