@@ -1293,6 +1293,52 @@
    "status": "Played"
   }
  ],
- "live": [],
- "updated": "2026-12-22T13:35:19Z"
+ "live": [
+  {
+   "id": "16-16-4241478",
+   "week": 16,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "DeVonta Smith",
+   "slot": "WR",
+   "nfl": "PHI",
+   "points": 0.0,
+   "gameId": "401873140",
+   "game": "HOU @ PHI",
+   "clock": "7:07 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-11-2971573",
+   "week": 16,
+   "teamId": 11,
+   "team": "Toronto Tricerit!ts",
+   "owner": "John Tagios",
+   "player": "Ka'imi Fairbairn",
+   "slot": "K",
+   "nfl": "HOU",
+   "points": 0.0,
+   "gameId": "401873140",
+   "game": "HOU @ PHI",
+   "clock": "7:07 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-2-4686422",
+   "week": 16,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Xavier Hutchinson",
+   "slot": "WR",
+   "nfl": "HOU",
+   "points": 0.0,
+   "gameId": "401873140",
+   "game": "HOU @ PHI",
+   "clock": "7:07 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-25T01:30:19Z"
 }
