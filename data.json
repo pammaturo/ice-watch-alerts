@@ -1293,22 +1293,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "16-2-4686422",
-   "week": 16,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Xavier Hutchinson",
-   "slot": "WR",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873140",
-   "game": "HOU @ PHI",
-   "clock": "4:49 - 2nd",
-   "quarter": 2
-  }
- ],
- "updated": "2026-12-25T02:15:17Z"
+ "live": [],
+ "updated": "2026-12-25T02:30:19Z"
 }
