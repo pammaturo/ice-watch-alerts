@@ -1306,22 +1306,7 @@
    "points": 0.0,
    "gameId": "401873140",
    "game": "HOU @ PHI",
-   "clock": "7:07 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-11-2971573",
-   "week": 16,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Ka'imi Fairbairn",
-   "slot": "K",
-   "nfl": "HOU",
-   "points": 0.0,
-   "gameId": "401873140",
-   "game": "HOU @ PHI",
-   "clock": "7:07 - 1st",
+   "clock": "1:30 - 1st",
    "quarter": 1
   },
   {
@@ -1336,9 +1321,9 @@
    "points": 0.0,
    "gameId": "401873140",
    "game": "HOU @ PHI",
-   "clock": "7:07 - 1st",
+   "clock": "1:30 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-25T01:30:19Z"
+ "updated": "2026-12-25T01:45:15Z"
 }
