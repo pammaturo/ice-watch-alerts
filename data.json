@@ -1306,7 +1306,7 @@
    "points": -0.1,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "8:01 - 2nd",
+   "clock": "2:00 - 2nd",
    "quarter": 2
   },
   {
@@ -1321,7 +1321,7 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "5:16 - 2nd",
+   "clock": "1:37 - 2nd",
    "quarter": 2
   },
   {
@@ -1336,7 +1336,7 @@
    "points": 0.0,
    "gameId": "401873148",
    "game": "ARI @ NO",
-   "clock": "9:19 - 2nd",
+   "clock": "3:27 - 2nd",
    "quarter": 2
   },
   {
@@ -1351,7 +1351,7 @@
    "points": 0.0,
    "gameId": "401873146",
    "game": "TB @ ATL",
-   "clock": "5:41 - 2nd",
+   "clock": "1:03 - 2nd",
    "quarter": 2
   },
   {
@@ -1366,37 +1366,7 @@
    "points": 0.0,
    "gameId": "401873148",
    "game": "ARI @ NO",
-   "clock": "9:19 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "16-3-4047650",
-   "week": 16,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "DK Metcalf",
-   "slot": "FLEX",
-   "nfl": "PIT",
-   "points": 0.0,
-   "gameId": "401873144",
-   "game": "CAR @ PIT",
-   "clock": "8:01 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "16-4-4367209",
-   "week": 16,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Greg Dulcich",
-   "slot": "TE",
-   "nfl": "MIA",
-   "points": 0.0,
-   "gameId": "401873150",
-   "game": "LAC @ MIA",
-   "clock": "6:13 - 2nd",
+   "clock": "3:27 - 2nd",
    "quarter": 2
   },
   {
@@ -1411,24 +1381,9 @@
    "points": 0.0,
    "gameId": "401873150",
    "game": "LAC @ MIA",
-   "clock": "6:13 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "16-3-4808766",
-   "week": 16,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Mason Taylor",
-   "slot": "TE",
-   "nfl": "NYJ",
-   "points": 0.0,
-   "gameId": "401873151",
-   "game": "NE @ NYJ",
-   "clock": "5:16 - 2nd",
+   "clock": "2:49 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-27T19:00:22Z"
+ "updated": "2026-12-27T19:15:16Z"
 }
