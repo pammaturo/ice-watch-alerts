@@ -1334,36 +1334,6 @@
  ],
  "live": [
   {
-   "id": "16-14-4428718",
-   "week": 16,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Tre Tucker",
-   "slot": "WR",
-   "nfl": "LV",
-   "points": 0.0,
-   "gameId": "401873152",
-   "game": "TEN @ LV",
-   "clock": "15:00 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "16-10-4431353",
-   "week": 16,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Xavier Restrepo",
-   "slot": "WR",
-   "nfl": "TEN",
-   "points": 0.0,
-   "gameId": "401873152",
-   "game": "TEN @ LV",
-   "clock": "15:00 - 2nd",
-   "quarter": 2
-  },
-  {
    "id": "16-1-4431466",
    "week": 16,
    "teamId": 1,
@@ -1375,24 +1345,24 @@
    "points": 0.0,
    "gameId": "401873153",
    "game": "SF @ KC",
-   "clock": "4:32 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
-   "id": "16-9-15847",
+   "id": "16-14-4428718",
    "week": 16,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Travis Kelce",
-   "slot": "TE",
-   "nfl": "KC",
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Tre Tucker",
+   "slot": "WR",
+   "nfl": "LV",
    "points": 0.0,
-   "gameId": "401873153",
-   "game": "SF @ KC",
-   "clock": "4:32 - 1st",
-   "quarter": 1
+   "gameId": "401873152",
+   "game": "TEN @ LV",
+   "clock": "7:29 - 2nd",
+   "quarter": 2
   }
  ],
- "updated": "2026-12-27T21:45:16Z"
+ "updated": "2026-12-27T22:00:23Z"
 }
