@@ -1306,7 +1306,7 @@
    "points": -1.4,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "10:15 - 1st",
+   "clock": "5:47 - 1st",
    "quarter": 1
   },
   {
@@ -1321,7 +1321,7 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "7:22 - 1st",
+   "clock": "2:09 - 1st",
    "quarter": 1
   },
   {
@@ -1336,22 +1336,7 @@
    "points": 0.0,
    "gameId": "401873148",
    "game": "ARI @ NO",
-   "clock": "9:30 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-7-4258620",
-   "week": 16,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Andre Szmyt",
-   "slot": "K",
-   "nfl": "CLE",
-   "points": 0.0,
-   "gameId": "401873149",
-   "game": "CLE @ BAL",
-   "clock": "8:14 - 1st",
+   "clock": "6:04 - 1st",
    "quarter": 1
   },
   {
@@ -1366,7 +1351,7 @@
    "points": 0.0,
    "gameId": "401873146",
    "game": "TB @ ATL",
-   "clock": "4:25 - 1st",
+   "clock": "End of 1st",
    "quarter": 1
   },
   {
@@ -1381,7 +1366,7 @@
    "points": 0.0,
    "gameId": "401873148",
    "game": "ARI @ NO",
-   "clock": "9:30 - 1st",
+   "clock": "6:04 - 1st",
    "quarter": 1
   },
   {
@@ -1396,7 +1381,22 @@
    "points": 0.0,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "10:15 - 1st",
+   "clock": "5:47 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-7-3043078",
+   "week": 16,
+   "teamId": 7,
+   "team": "your mom alright",
+   "owner": "Dylan Snyder",
+   "player": "Derrick Henry",
+   "slot": "RB",
+   "nfl": "BAL",
+   "points": 0.0,
+   "gameId": "401873149",
+   "game": "CLE @ BAL",
+   "clock": "4:48 - 1st",
    "quarter": 1
   },
   {
@@ -1411,7 +1411,7 @@
    "points": 0.0,
    "gameId": "401873148",
    "game": "ARI @ NO",
-   "clock": "9:30 - 1st",
+   "clock": "6:04 - 1st",
    "quarter": 1
   },
   {
@@ -1426,7 +1426,7 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "7:22 - 1st",
+   "clock": "2:09 - 1st",
    "quarter": 1
   },
   {
@@ -1441,7 +1441,7 @@
    "points": 0.0,
    "gameId": "401873150",
    "game": "LAC @ MIA",
-   "clock": "6:13 - 1st",
+   "clock": "2:41 - 1st",
    "quarter": 1
   },
   {
@@ -1456,7 +1456,7 @@
    "points": 0.0,
    "gameId": "401873149",
    "game": "CLE @ BAL",
-   "clock": "8:14 - 1st",
+   "clock": "4:48 - 1st",
    "quarter": 1
   },
   {
@@ -1471,7 +1471,7 @@
    "points": 0.0,
    "gameId": "401873150",
    "game": "LAC @ MIA",
-   "clock": "6:13 - 1st",
+   "clock": "2:41 - 1st",
    "quarter": 1
   },
   {
@@ -1486,7 +1486,7 @@
    "points": 0.0,
    "gameId": "401873148",
    "game": "ARI @ NO",
-   "clock": "9:30 - 1st",
+   "clock": "6:04 - 1st",
    "quarter": 1
   },
   {
@@ -1501,7 +1501,7 @@
    "points": 0.0,
    "gameId": "401873149",
    "game": "CLE @ BAL",
-   "clock": "8:14 - 1st",
+   "clock": "4:48 - 1st",
    "quarter": 1
   },
   {
@@ -1516,22 +1516,7 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "7:22 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-9-4361432",
-   "week": 16,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Romeo Doubs",
-   "slot": "WR",
-   "nfl": "NE",
-   "points": 0.0,
-   "gameId": "401873151",
-   "game": "NE @ NYJ",
-   "clock": "7:22 - 1st",
+   "clock": "2:09 - 1st",
    "quarter": 1
   },
   {
@@ -1546,24 +1531,9 @@
    "points": 0.0,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "10:15 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-7-4429615",
-   "week": 16,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Zay Flowers",
-   "slot": "WR",
-   "nfl": "BAL",
-   "points": 0.0,
-   "gameId": "401873149",
-   "game": "CLE @ BAL",
-   "clock": "8:14 - 1st",
+   "clock": "5:47 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-27T18:20:23Z"
+ "updated": "2026-12-27T18:30:17Z"
 }
