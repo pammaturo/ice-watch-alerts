@@ -1306,8 +1306,8 @@
    "points": -0.1,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "Halftime",
-   "quarter": 2
+   "clock": "13:41 - 3rd",
+   "quarter": 3
   },
   {
    "id": "16-16-4597500",
@@ -1321,8 +1321,8 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "0:03 - 2nd",
-   "quarter": 2
+   "clock": "15:00 - 3rd",
+   "quarter": 3
   },
   {
    "id": "16-12-4596448",
@@ -1336,23 +1336,8 @@
    "points": 0.0,
    "gameId": "401873146",
    "game": "TB @ ATL",
-   "clock": "Halftime",
-   "quarter": 2
-  },
-  {
-   "id": "16-11-4361370",
-   "week": 16,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Chris Olave",
-   "slot": "FLEX",
-   "nfl": "NO",
-   "points": 0.0,
-   "gameId": "401873148",
-   "game": "ARI @ NO",
-   "clock": "0:12 - 2nd",
-   "quarter": 2
+   "clock": "14:04 - 3rd",
+   "quarter": 3
   },
   {
    "id": "16-7-4682745",
@@ -1366,9 +1351,24 @@
    "points": 0.0,
    "gameId": "401873150",
    "game": "LAC @ MIA",
+   "clock": "13:38 - 3rd",
+   "quarter": 3
+  },
+  {
+   "id": "16-11-4361370",
+   "week": 16,
+   "teamId": 11,
+   "team": "Toronto Tricerit!ts",
+   "owner": "John Tagios",
+   "player": "Chris Olave",
+   "slot": "FLEX",
+   "nfl": "NO",
+   "points": 0.0,
+   "gameId": "401873148",
+   "game": "ARI @ NO",
    "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-12-27T19:30:19Z"
+ "updated": "2026-12-27T19:45:16Z"
 }
