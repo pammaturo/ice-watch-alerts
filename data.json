@@ -1306,7 +1306,7 @@
    "points": -0.1,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "13:41 - 3rd",
+   "clock": "8:40 - 3rd",
    "quarter": 3
   },
   {
@@ -1321,7 +1321,7 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "15:00 - 3rd",
+   "clock": "9:45 - 3rd",
    "quarter": 3
   },
   {
@@ -1336,7 +1336,7 @@
    "points": 0.0,
    "gameId": "401873146",
    "game": "TB @ ATL",
-   "clock": "14:04 - 3rd",
+   "clock": "8:25 - 3rd",
    "quarter": 3
   },
   {
@@ -1351,24 +1351,9 @@
    "points": 0.0,
    "gameId": "401873150",
    "game": "LAC @ MIA",
-   "clock": "13:38 - 3rd",
+   "clock": "7:11 - 3rd",
    "quarter": 3
-  },
-  {
-   "id": "16-11-4361370",
-   "week": 16,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Chris Olave",
-   "slot": "FLEX",
-   "nfl": "NO",
-   "points": 0.0,
-   "gameId": "401873148",
-   "game": "ARI @ NO",
-   "clock": "Halftime",
-   "quarter": 2
   }
  ],
- "updated": "2026-12-27T19:45:16Z"
+ "updated": "2026-12-27T20:00:21Z"
 }
