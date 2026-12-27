@@ -1306,7 +1306,7 @@
    "points": -0.1,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "2:00 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1321,22 +1321,7 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "1:37 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "16-14-3054850",
-   "week": 16,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Alvin Kamara",
-   "slot": "RB",
-   "nfl": "NO",
-   "points": 0.0,
-   "gameId": "401873148",
-   "game": "ARI @ NO",
-   "clock": "3:27 - 2nd",
+   "clock": "0:03 - 2nd",
    "quarter": 2
   },
   {
@@ -1351,7 +1336,7 @@
    "points": 0.0,
    "gameId": "401873146",
    "game": "TB @ ATL",
-   "clock": "1:03 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   },
   {
@@ -1366,7 +1351,7 @@
    "points": 0.0,
    "gameId": "401873148",
    "game": "ARI @ NO",
-   "clock": "3:27 - 2nd",
+   "clock": "0:12 - 2nd",
    "quarter": 2
   },
   {
@@ -1381,9 +1366,9 @@
    "points": 0.0,
    "gameId": "401873150",
    "game": "LAC @ MIA",
-   "clock": "2:49 - 2nd",
+   "clock": "Halftime",
    "quarter": 2
   }
  ],
- "updated": "2026-12-27T19:15:16Z"
+ "updated": "2026-12-27T19:30:19Z"
 }
