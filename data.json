@@ -1345,24 +1345,9 @@
    "points": 0.0,
    "gameId": "401873153",
    "game": "SF @ KC",
-   "clock": "8:12 - 2nd",
-   "quarter": 2
-  },
-  {
-   "id": "16-14-4428718",
-   "week": 16,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Tre Tucker",
-   "slot": "WR",
-   "nfl": "LV",
-   "points": 0.0,
-   "gameId": "401873152",
-   "game": "TEN @ LV",
-   "clock": "1:02 - 2nd",
+   "clock": "1:57 - 2nd",
    "quarter": 2
   }
  ],
- "updated": "2026-12-27T22:15:13Z"
+ "updated": "2026-12-27T22:30:19Z"
 }
