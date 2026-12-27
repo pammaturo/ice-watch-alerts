@@ -1316,7 +1316,7 @@
    "nfl": "NYJ",
    "points": 0.0,
    "gameId": "401873151",
-   "status": "Inactive"
+   "status": "Played"
   },
   {
    "id": "16-17-4372780",
@@ -1334,34 +1334,34 @@
  ],
  "live": [
   {
-   "id": "16-7-3043078",
+   "id": "16-14-4428718",
    "week": 16,
-   "teamId": 7,
-   "team": "your mom alright",
-   "owner": "Dylan Snyder",
-   "player": "Derrick Henry",
-   "slot": "RB",
-   "nfl": "BAL",
-   "points": -0.1,
-   "gameId": "401873149",
-   "game": "CLE @ BAL",
-   "clock": "0:58 - OT",
-   "quarter": 5
-  },
-  {
-   "id": "16-9-4249087",
-   "week": 16,
-   "teamId": 9,
-   "team": "Fenway Food Smugglers",
-   "owner": "John O'Friel",
-   "player": "Matt Gay",
-   "slot": "K",
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Tre Tucker",
+   "slot": "WR",
    "nfl": "LV",
-   "points": -1.0,
+   "points": 0.0,
    "gameId": "401873152",
    "game": "TEN @ LV",
-   "clock": "2:07 - 1st",
-   "quarter": 1
+   "clock": "15:00 - 2nd",
+   "quarter": 2
+  },
+  {
+   "id": "16-10-4431353",
+   "week": 16,
+   "teamId": 10,
+   "team": "Arizona Diamondbacks",
+   "owner": "Daniel Kelly",
+   "player": "Xavier Restrepo",
+   "slot": "WR",
+   "nfl": "TEN",
+   "points": 0.0,
+   "gameId": "401873152",
+   "game": "TEN @ LV",
+   "clock": "15:00 - 2nd",
+   "quarter": 2
   },
   {
    "id": "16-1-4431466",
@@ -1375,52 +1375,7 @@
    "points": 0.0,
    "gameId": "401873153",
    "game": "SF @ KC",
-   "clock": "12:29 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-4-4696044",
-   "week": 16,
-   "teamId": 4,
-   "team": "Funnel Guy",
-   "owner": "Ryan Gregware",
-   "player": "Kaelon Black",
-   "slot": "RB",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873153",
-   "game": "SF @ KC",
-   "clock": "12:29 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-8-4567048",
-   "week": 16,
-   "teamId": 8,
-   "team": "BJ's Ferguson",
-   "owner": "David Smeriglio",
-   "player": "Kenneth Walker III",
-   "slot": "RB",
-   "nfl": "KC",
-   "points": 0.0,
-   "gameId": "401873153",
-   "game": "SF @ KC",
-   "clock": "12:29 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-16-3916148",
-   "week": 16,
-   "teamId": 16,
-   "team": "Manhattan M!dgets",
-   "owner": "Nick Tasolides",
-   "player": "Tony Pollard",
-   "slot": "RB",
-   "nfl": "TEN",
-   "points": 0.0,
-   "gameId": "401873152",
-   "game": "TEN @ LV",
-   "clock": "2:07 - 1st",
+   "clock": "4:32 - 1st",
    "quarter": 1
   },
   {
@@ -1435,39 +1390,9 @@
    "points": 0.0,
    "gameId": "401873153",
    "game": "SF @ KC",
-   "clock": "12:29 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-14-4428718",
-   "week": 16,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Tre Tucker",
-   "slot": "WR",
-   "nfl": "LV",
-   "points": 0.0,
-   "gameId": "401873152",
-   "game": "TEN @ LV",
-   "clock": "2:07 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-10-4431353",
-   "week": 16,
-   "teamId": 10,
-   "team": "Arizona Diamondbacks",
-   "owner": "Daniel Kelly",
-   "player": "Xavier Restrepo",
-   "slot": "WR",
-   "nfl": "TEN",
-   "points": 0.0,
-   "gameId": "401873152",
-   "game": "TEN @ LV",
-   "clock": "2:07 - 1st",
+   "clock": "4:32 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-27T21:30:18Z"
+ "updated": "2026-12-27T21:45:16Z"
 }
