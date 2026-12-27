@@ -1295,6 +1295,21 @@
  ],
  "live": [
   {
+   "id": "16-12-4596448",
+   "week": 16,
+   "teamId": 12,
+   "team": "i fell in love with a lesbian",
+   "owner": "Nikhil Mehta",
+   "player": "Bucky Irving",
+   "slot": "RB",
+   "nfl": "TB",
+   "points": 0.0,
+   "gameId": "401873146",
+   "game": "TB @ ATL",
+   "clock": "15:00 - 4th",
+   "quarter": 4
+  },
+  {
    "id": "16-17-4372780",
    "week": 16,
    "teamId": 17,
@@ -1306,7 +1321,7 @@
    "points": -0.1,
    "gameId": "401873144",
    "game": "CAR @ PIT",
-   "clock": "8:40 - 3rd",
+   "clock": "2:59 - 3rd",
    "quarter": 3
   },
   {
@@ -1321,22 +1336,7 @@
    "points": 0.0,
    "gameId": "401873151",
    "game": "NE @ NYJ",
-   "clock": "9:45 - 3rd",
-   "quarter": 3
-  },
-  {
-   "id": "16-12-4596448",
-   "week": 16,
-   "teamId": 12,
-   "team": "i fell in love with a lesbian",
-   "owner": "Nikhil Mehta",
-   "player": "Bucky Irving",
-   "slot": "RB",
-   "nfl": "TB",
-   "points": 0.0,
-   "gameId": "401873146",
-   "game": "TB @ ATL",
-   "clock": "8:25 - 3rd",
+   "clock": "3:42 - 3rd",
    "quarter": 3
   },
   {
@@ -1351,9 +1351,9 @@
    "points": 0.0,
    "gameId": "401873150",
    "game": "LAC @ MIA",
-   "clock": "7:11 - 3rd",
+   "clock": "0:20 - 3rd",
    "quarter": 3
   }
  ],
- "updated": "2026-12-27T20:00:21Z"
+ "updated": "2026-12-27T20:15:16Z"
 }
