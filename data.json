@@ -1345,6 +1345,82 @@
    "status": "Played"
   }
  ],
- "live": [],
- "updated": "2026-12-28T00:30:21Z"
+ "live": [
+  {
+   "id": "16-14-4686361",
+   "week": 16,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Cam Little",
+   "slot": "K",
+   "nfl": "JAX",
+   "points": 0.0,
+   "gameId": "401873154",
+   "game": "JAX @ DAL",
+   "clock": "12:13 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-3-2577417",
+   "week": 16,
+   "teamId": 3,
+   "team": "The Ball $acks",
+   "owner": "Patrick Ammaturo",
+   "player": "Dak Prescott",
+   "slot": "QB",
+   "nfl": "DAL",
+   "points": 0.0,
+   "gameId": "401873154",
+   "game": "JAX @ DAL",
+   "clock": "12:13 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-3-4426354",
+   "week": 16,
+   "teamId": 3,
+   "team": "The Ball $acks",
+   "owner": "Patrick Ammaturo",
+   "player": "George Pickens",
+   "slot": "WR",
+   "nfl": "DAL",
+   "points": 0.0,
+   "gameId": "401873154",
+   "game": "JAX @ DAL",
+   "clock": "12:13 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-1-4361579",
+   "week": 16,
+   "teamId": 1,
+   "team": "May I Take Your Hat Sir",
+   "owner": "Adam Wernoch",
+   "player": "Javonte Williams",
+   "slot": "FLEX",
+   "nfl": "DAL",
+   "points": 0.0,
+   "gameId": "401873154",
+   "game": "JAX @ DAL",
+   "clock": "12:13 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-11-4432620",
+   "week": 16,
+   "teamId": 11,
+   "team": "Toronto Tricerit!ts",
+   "owner": "John Tagios",
+   "player": "Parker Washington",
+   "slot": "WR",
+   "nfl": "JAX",
+   "points": 0.0,
+   "gameId": "401873154",
+   "game": "JAX @ DAL",
+   "clock": "12:13 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-28T01:30:20Z"
 }
