@@ -1293,6 +1293,19 @@
    "status": "Played"
   },
   {
+   "id": "16-1-4431466",
+   "week": 16,
+   "teamId": 1,
+   "team": "May I Take Your Hat Sir",
+   "owner": "Adam Wernoch",
+   "player": "Jordan Watkins",
+   "slot": "WR",
+   "nfl": "SF",
+   "points": 0.0,
+   "gameId": "401873153",
+   "status": "Played"
+  },
+  {
    "id": "16-12-4596448",
    "week": 16,
    "teamId": 12,
@@ -1332,22 +1345,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "16-1-4431466",
-   "week": 16,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "Jordan Watkins",
-   "slot": "WR",
-   "nfl": "SF",
-   "points": 0.0,
-   "gameId": "401873153",
-   "game": "SF @ KC",
-   "clock": "1:56 - 4th",
-   "quarter": 4
-  }
- ],
- "updated": "2026-12-28T00:15:18Z"
+ "live": [],
+ "updated": "2026-12-28T00:30:21Z"
 }
