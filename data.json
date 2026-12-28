@@ -1355,25 +1355,10 @@
    "player": "Dak Prescott",
    "slot": "QB",
    "nfl": "DAL",
-   "points": -1.68,
+   "points": -0.64,
    "gameId": "401873154",
    "game": "JAX @ DAL",
-   "clock": "9:31 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-3-4426354",
-   "week": 16,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "George Pickens",
-   "slot": "WR",
-   "nfl": "DAL",
-   "points": 0.0,
-   "gameId": "401873154",
-   "game": "JAX @ DAL",
-   "clock": "9:31 - 1st",
+   "clock": "2:25 - 1st",
    "quarter": 1
   },
   {
@@ -1388,9 +1373,9 @@
    "points": 0.0,
    "gameId": "401873154",
    "game": "JAX @ DAL",
-   "clock": "9:31 - 1st",
+   "clock": "2:25 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-28T01:45:34Z"
+ "updated": "2026-12-28T02:00:31Z"
 }
