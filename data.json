@@ -1355,27 +1355,12 @@
    "player": "Dak Prescott",
    "slot": "QB",
    "nfl": "DAL",
-   "points": -0.64,
+   "points": -0.2,
    "gameId": "401873154",
    "game": "JAX @ DAL",
-   "clock": "2:25 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-11-4432620",
-   "week": 16,
-   "teamId": 11,
-   "team": "Toronto Tricerit!ts",
-   "owner": "John Tagios",
-   "player": "Parker Washington",
-   "slot": "WR",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873154",
-   "game": "JAX @ DAL",
-   "clock": "2:25 - 1st",
-   "quarter": 1
+   "clock": "14:48 - 2nd",
+   "quarter": 2
   }
  ],
- "updated": "2026-12-28T02:00:31Z"
+ "updated": "2026-12-28T02:15:16Z"
 }
