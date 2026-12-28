@@ -1347,21 +1347,6 @@
  ],
  "live": [
   {
-   "id": "16-14-4686361",
-   "week": 16,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Cam Little",
-   "slot": "K",
-   "nfl": "JAX",
-   "points": 0.0,
-   "gameId": "401873154",
-   "game": "JAX @ DAL",
-   "clock": "12:13 - 1st",
-   "quarter": 1
-  },
-  {
    "id": "16-3-2577417",
    "week": 16,
    "teamId": 3,
@@ -1370,10 +1355,10 @@
    "player": "Dak Prescott",
    "slot": "QB",
    "nfl": "DAL",
-   "points": 0.0,
+   "points": -1.68,
    "gameId": "401873154",
    "game": "JAX @ DAL",
-   "clock": "12:13 - 1st",
+   "clock": "9:31 - 1st",
    "quarter": 1
   },
   {
@@ -1388,22 +1373,7 @@
    "points": 0.0,
    "gameId": "401873154",
    "game": "JAX @ DAL",
-   "clock": "12:13 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-1-4361579",
-   "week": 16,
-   "teamId": 1,
-   "team": "May I Take Your Hat Sir",
-   "owner": "Adam Wernoch",
-   "player": "Javonte Williams",
-   "slot": "FLEX",
-   "nfl": "DAL",
-   "points": 0.0,
-   "gameId": "401873154",
-   "game": "JAX @ DAL",
-   "clock": "12:13 - 1st",
+   "clock": "9:31 - 1st",
    "quarter": 1
   },
   {
@@ -1418,9 +1388,9 @@
    "points": 0.0,
    "gameId": "401873154",
    "game": "JAX @ DAL",
-   "clock": "12:13 - 1st",
+   "clock": "9:31 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-28T01:30:20Z"
+ "updated": "2026-12-28T01:45:34Z"
 }
