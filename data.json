@@ -1345,22 +1345,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "16-3-2577417",
-   "week": 16,
-   "teamId": 3,
-   "team": "The Ball $acks",
-   "owner": "Patrick Ammaturo",
-   "player": "Dak Prescott",
-   "slot": "QB",
-   "nfl": "DAL",
-   "points": -0.2,
-   "gameId": "401873154",
-   "game": "JAX @ DAL",
-   "clock": "14:48 - 2nd",
-   "quarter": 2
-  }
- ],
- "updated": "2026-12-28T02:15:16Z"
+ "live": [],
+ "updated": "2026-12-28T02:19:55Z"
 }
