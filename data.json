@@ -1345,6 +1345,52 @@
    "status": "Played"
   }
  ],
- "live": [],
- "updated": "2026-12-28T02:19:55Z"
+ "live": [
+  {
+   "id": "16-14-4374302",
+   "week": 16,
+   "teamId": 14,
+   "team": "Team Egg",
+   "owner": "Thomas Egg",
+   "player": "Amon-Ra St. Brown",
+   "slot": "FLEX",
+   "nfl": "DET",
+   "points": 0.0,
+   "gameId": "401873155",
+   "game": "NYG @ DET",
+   "clock": "7:39 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-16-4361050",
+   "week": 16,
+   "teamId": 16,
+   "team": "Manhattan M!dgets",
+   "owner": "Nick Tasolides",
+   "player": "Isaiah Likely",
+   "slot": "TE",
+   "nfl": "NYG",
+   "points": 0.0,
+   "gameId": "401873155",
+   "game": "NYG @ DET",
+   "clock": "7:39 - 1st",
+   "quarter": 1
+  },
+  {
+   "id": "16-2-4689936",
+   "week": 16,
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Jake Bates",
+   "slot": "K",
+   "nfl": "DET",
+   "points": 0.0,
+   "gameId": "401873155",
+   "game": "NYG @ DET",
+   "clock": "7:39 - 1st",
+   "quarter": 1
+  }
+ ],
+ "updated": "2026-12-29T01:30:18Z"
 }
