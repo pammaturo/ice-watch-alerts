@@ -1345,22 +1345,6 @@
    "status": "Played"
   }
  ],
- "live": [
-  {
-   "id": "16-2-4689936",
-   "week": 16,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Jake Bates",
-   "slot": "K",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873155",
-   "game": "NYG @ DET",
-   "clock": "2:00 - 2nd",
-   "quarter": 2
-  }
- ],
- "updated": "2026-12-29T02:30:39Z"
+ "live": [],
+ "updated": "2026-12-29T02:45:18Z"
 }
