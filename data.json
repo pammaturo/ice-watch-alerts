@@ -1347,18 +1347,18 @@
  ],
  "live": [
   {
-   "id": "16-14-4374302",
+   "id": "16-2-4689936",
    "week": 16,
-   "teamId": 14,
-   "team": "Team Egg",
-   "owner": "Thomas Egg",
-   "player": "Amon-Ra St. Brown",
-   "slot": "FLEX",
+   "teamId": 2,
+   "team": "LEBRON RAYMONE JAMES SR.",
+   "owner": "Matt Reddy",
+   "player": "Jake Bates",
+   "slot": "K",
    "nfl": "DET",
-   "points": 0.0,
+   "points": -1.0,
    "gameId": "401873155",
    "game": "NYG @ DET",
-   "clock": "7:39 - 1st",
+   "clock": "0:33 - 1st",
    "quarter": 1
   },
   {
@@ -1373,24 +1373,9 @@
    "points": 0.0,
    "gameId": "401873155",
    "game": "NYG @ DET",
-   "clock": "7:39 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "16-2-4689936",
-   "week": 16,
-   "teamId": 2,
-   "team": "LEBRON RAYMONE JAMES SR.",
-   "owner": "Matt Reddy",
-   "player": "Jake Bates",
-   "slot": "K",
-   "nfl": "DET",
-   "points": 0.0,
-   "gameId": "401873155",
-   "game": "NYG @ DET",
-   "clock": "7:39 - 1st",
+   "clock": "0:33 - 1st",
    "quarter": 1
   }
  ],
- "updated": "2026-12-29T01:30:18Z"
+ "updated": "2026-12-29T01:45:16Z"
 }
