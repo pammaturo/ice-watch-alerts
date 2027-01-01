@@ -1553,37 +1553,6 @@
    "status": "Empty slot"
   }
  ],
- "live": [
-  {
-   "id": "17-15-4360234",
-   "week": 17,
-   "teamId": 15,
-   "team": "Droopy Nuts",
-   "owner": "Sam Davis",
-   "player": "Evan McPherson",
-   "slot": "K",
-   "nfl": "CIN",
-   "points": 0.0,
-   "gameId": "401873156",
-   "game": "BAL @ CIN",
-   "clock": "6:46 - 1st",
-   "quarter": 1
-  },
-  {
-   "id": "17-17-4362628",
-   "week": 17,
-   "teamId": 17,
-   "team": "Club La La Land",
-   "owner": "Michael Calamari",
-   "player": "Ja'Marr Chase",
-   "slot": "WR",
-   "nfl": "CIN",
-   "points": 0.0,
-   "gameId": "401873156",
-   "game": "BAL @ CIN",
-   "clock": "6:46 - 1st",
-   "quarter": 1
-  }
- ],
- "updated": "2027-01-01T01:30:15Z"
+ "live": [],
+ "updated": "2027-01-01T01:45:12Z"
 }
